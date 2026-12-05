@@ -147,7 +147,7 @@ footer p {{ margin: 0; }}
   {INS_HTML}
   {"".join(sections)}
   <footer>
-    <p>Times: videos on Instagram and Facebook Reels at 8 PM Eastern (5 PM Pacific), the same video as a Pinterest video pin at 9 PM, image pins at 12 PM and 4 PM (Pinterest also at 9 PM), carousels on Instagram and Facebook at 6 PM. US clocks went back on Sun Nov 1, so Bucharest is 7 hours ahead of Eastern this week.</p>
+    <p>Times: videos on Instagram and Facebook Reels at 8 PM Eastern (5 PM Pacific), the same video as a Pinterest video pin at 9 PM, image pins at 12 PM and 4 PM (Pinterest also at 9 PM), carousels and question posts on Instagram and Facebook at 6 PM. US clocks went back on Sun Nov 1, so Bucharest is 7 hours ahead of Eastern this week.</p>
     <p>Pinterest links carry Amazon Attribution tags; Facebook posts carry the Facebook tag in the first comment, Instagram uses the bio links. Sales can be traced to each platform.</p>
   </footer>
 </div>
