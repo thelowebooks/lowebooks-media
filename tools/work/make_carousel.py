@@ -9,7 +9,11 @@ c = json.load(open(sys.argv[1])); key = c['book']; b = BOOKS[key]
 def slide(i, inner):
     return f'<section class="slide" id="s{i}">{header(key)}<div class="bc"><div class="top ser"><span>{e(b["series"])}</span><span>{i+1} / 5</span></div>{inner}</div>{footer()}</section>'
 
-s = [slide(0, f'<div><h1 class="display">{e(c["h0"])}</h1></div><div class="prompt">{e(c["p0"])} Swipe →</div>')]
+if c.get('photo'):
+    s = [f'<section class="slide ph" id="s0"><img class="bg" src="{c["photo"]}" style="object-position:{c.get("pos", "50% 50%")}"><div class="pill">{header(key)}</div>'
+         f'<div class="pc" style="{c.get("edge", "bottom:56px")}"><div class="ser">{e(b["series"])} · 1 / 5</div><h1 class="display">{e(c["h0"])}</h1><div class="prompt">{e(c["p0"])} Swipe →</div></div></section>']
+else:
+    s = [slide(0, f'<div><h1 class="display">{e(c["h0"])}</h1></div><div class="prompt">{e(c["p0"])} Swipe →</div>')]
 for i, q in enumerate(c['qs'], 1):
     s.append(slide(i, f'<div class="tile qq"><div class="n display">{i}</div><div class="display q">{e(q["q"])}</div></div><div class="prompt">{e(q["hint"])}</div>'))
 if c.get('followcard'):
@@ -27,6 +31,10 @@ h1{{font-size:112px;margin:0}} p{{font-size:40px;font-weight:600;margin:26px 0 0
 .prompt{{font-size:40px;font-weight:700}}
 .qq{{padding:54px 56px 66px}} .n{{font-size:190px;color:var(--link);line-height:.9;margin-bottom:34px}} .q{{font-size:76px;line-height:1.08}}
 .fl{{padding:56px}} .fl .display{{font-size:64px}}
+.slide.ph{{padding:0}} .bg{{position:absolute;inset:0;width:1080px;height:1350px;object-fit:cover}}
+.pill{{position:absolute;left:44px;right:44px;top:40px;background:#FFF5DC;border-radius:999px;padding:18px 34px}}
+.pc{{position:absolute;left:44px;right:44px;background:#FFF5DC;border-radius:48px;border-top:20px solid var(--acc);padding:48px 52px}}
+.pc .ser{{font-size:27px;color:var(--link)}} .pc h1{{font-size:84px;margin:20px 0 26px;line-height:1.05}} .pc .prompt{{font-size:34px}}
 </style></head><body><div class="frame">{"".join(s)}</div><script src="anim.js"></script>
 <script>function render(n){{document.querySelectorAll('.slide').forEach((s,i)=>s.style.display=i===n?'flex':'none');}}</script></body></html>'''
 open(sys.argv[2], 'w').write(page)

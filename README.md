@@ -19,3 +19,9 @@ https://thelowebooks.github.io/lowebooks-media/
 `tools/work/brand.py` holds the shared shell (cream page, header with book chip, accent card, footer) and the accent colour and series label per book.
 `make_video.py` is the shared video shell used by `make_timer.py`, `make_trivia.py` and `make_maze.py`; `make_pins.py` and `make_carousel.py` use the same shell.
 Maze videos: `make_maze.py video <maze_dir> <config.json> <out.html>`; maze pins: `make_maze.py pin <maze_dir> <out.png> <headline>`.
+
+## Slideshow reels, music and photo pins (from week 2026-w51)
+- `tools/scripts/slideshow.py` turns carousel panels into a 1080x1920 slideshow reel (the Facebook version of a carousel).
+- `tools/scripts/music.py` synthesises the original music bed; a page sets `window.MUSIC` and `render.py` mixes it in.
+- Videos keep text out of the bottom 20% and the right 140 px; the end card lasts 1.5 s.
+- `tools/work/make_pins.py`: `photo_pin` (family E, Pexels scene), `page_pin` (family A), `gift_pin` (family C).

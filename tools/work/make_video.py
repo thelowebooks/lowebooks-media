@@ -8,31 +8,35 @@ def build(cfg, out):
     key = cfg['book']; b = BOOKS[key]
     cfg.setdefault('series', b['series'])
     tpl = r'''<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>__VARS____CSS__
-.frame{width:1080px;height:1920px;padding:130px 60px 200px;gap:40px}
+.frame{width:1080px;height:1920px;padding:110px 140px 392px 80px;gap:30px}
 .hd .logo,.hd .chip{font-size:32px}.ft{font-size:31px}
-.scene{padding:56px 56px 52px;align-items:center;justify-content:space-between;gap:24px;text-align:center}
+.scene{padding:44px 44px 40px;align-items:center;justify-content:space-between;gap:24px;text-align:center}
 .ser{font-size:34px}
 .hook{font-size:72px;line-height:1.04;margin-top:22px}
-.card2{width:100%;padding:50px 48px;font-size:__QSIZE__px;line-height:1.1;text-align:left}
+.card2{width:100%;padding:36px 40px;font-size:__QSIZE__px;line-height:1.1;text-align:left}
 .count{font-size:32px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
-.opts{display:flex;flex-direction:column;gap:18px;width:100%}
-.opt{display:flex;align-items:center;gap:26px;padding:13px 30px;font-size:46px;font-weight:700;text-align:left;border-radius:28px}
-.opt b{flex:0 0 66px;height:66px;border-radius:50%;background:var(--acc);color:var(--on);display:flex;align-items:center;justify-content:center;font-family:'Bricolage';font-size:40px}
+.opts{display:flex;flex-direction:column;gap:12px;width:100%}
+.opt{display:flex;align-items:center;gap:26px;padding:8px 26px;font-size:40px;font-weight:700;text-align:left;border-radius:28px}
+.opt b{flex:0 0 58px;height:58px;border-radius:50%;background:var(--acc);color:var(--on);display:flex;align-items:center;justify-content:center;font-family:'Bricolage';font-size:40px}
 .opt.good{background:#1E1A16;color:#FFF5DC;transform:scale(1.03)} .opt.dim{opacity:.35}
-.foot{height:210px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;width:100%}
-.timer{position:relative;width:200px;height:200px}
+.foot{height:176px;flex:0 0 auto;display:flex;align-items:center;justify-content:center;width:100%}
+.timer{position:relative;width:170px;height:170px}
 .timer svg{position:absolute;inset:0}
-.timer .num{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:112px}
+.timer .num{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:96px}
 .answer{display:none;font-size:74px;line-height:1.05}
 .answer small{display:block;font-size:30px;letter-spacing:.18em;text-transform:uppercase;margin-bottom:10px;font-family:'DM Sans'}
 .prompt{font-size:40px;font-weight:700}
-.mz{width:810px;height:810px;position:relative;flex:0 0 auto}
-.mz img{position:absolute;left:36px;top:36px;width:738px;height:738px;object-fit:contain}
-.secs{font-size:130px;line-height:1}
+.mz{width:720px;height:720px;position:relative;flex:0 0 auto}
+.mz img{position:absolute;left:36px;top:36px;width:648px;height:648px;object-fit:contain}
+.secs{font-size:110px;line-height:1}
 .bar{width:100%;height:18px;border-radius:9px;background:rgba(255,245,220,.28);overflow:hidden}.bar div{height:100%;background:#FFF5DC}
-h1{font-size:112px;margin:30px 0 0}
+h1{font-size:96px;margin:30px 0 0}
 .sub{font-size:44px;font-weight:600;margin-top:28px}
-.follow{width:100%;padding:44px 36px;font-size:66px;line-height:1.08}
+.follow{width:100%;padding:40px 30px;font-size:58px;line-height:1.1}
+.li{width:100%;display:flex;gap:24px;align-items:center;padding:30px 34px;font-size:46px;line-height:1.14;text-align:left;font-weight:700}
+.li b{flex:0 0 64px;height:64px;border-radius:50%;background:var(--acc);color:var(--on);display:flex;align-items:center;justify-content:center;font-size:36px}
+.lis{width:100%;display:flex;flex-direction:column;gap:22px}
+.ask{width:100%;padding:80px 50px;font-size:80px;line-height:1.1;text-align:left}
 .tmr{font-size:50px;font-weight:700;line-height:1.15}
 .bk{font-size:32px;font-weight:600;line-height:1.4}
 .wrap{flex:1;position:relative;min-height:0}
@@ -57,6 +61,15 @@ if (C.kind==='maze') {
   window.draw=t=>{const up=t>=SECS; document.getElementById('secs').textContent=up?"Time's up":Math.ceil(SECS-t);
     document.getElementById('barw').style.visibility=up?'hidden':'visible'; document.getElementById('bar').style.width=clamp((SECS-t)/SECS,0,1)*100+'%';
     const p=document.getElementById('path'); if(t>=SECS+0.4){p.src=`${C.maze_dir}/path_${String(Math.round(clamp((t-SECS-0.4)/DRAW,0,1)*60)).padStart(3,'0')}.png`;p.style.opacity=1}else p.style.opacity=0;};
+} else if (C.kind==='list') {
+  END=8.5;
+  play.innerHTML = head + `<div class="lis">${C.items.map((q,i)=>`<div class="tile li display" id="li${i}"><b>${i+1}</b><span>${q}</span></div>`).join('')}</div><div class="prompt">${C.prompt}</div>`;
+  C.items.forEach((_,i)=>EVENTS.push(['pop',i*2.2]));
+  window.draw=t=>{C.items.forEach((_,i)=>{const el=document.getElementById('li'+i), p=i===0?1:ease((t-i*2.2)/0.3); el.style.opacity=p; el.style.transform=`translateY(${(1-p)*40}px)`;});};
+} else if (C.kind==='ask') {
+  END=7;
+  play.innerHTML = head.replace('<div class="hook display"></div>','') + `<div class="tile ask display">${C.q}</div><div class="prompt">${C.prompt}<div class="bk" style="margin-top:26px">${C.book_line}</div></div>`;
+  window.draw=t=>{document.querySelector('.ask').style.transform=`scale(${1+0.025*Math.sin(Math.PI*t/END)})`;};
 } else {
   const QS=C.qs, HAS=!!QS[0].answer, PER=HAS?6.5:5; END=QS.length*PER;
   play.innerHTML = head + `<div class="count" id="count"></div><div class="tile card2 display" id="qtext"></div><div class="opts" id="opts"></div>
@@ -73,8 +86,9 @@ if (C.kind==='maze') {
     document.getElementById('num').textContent=Math.max(1,TIME-Math.floor(lt));
     document.getElementById('ring').style.strokeDashoffset=703.7*clamp(lt/TIME,0,1);};
 }
-EVENTS.push(['ding',END]);
-window.DURATION=END+4;
+if (C.kind==='maze'||C.kind==='quiz') EVENTS.push(['ding',END]);
+window.MUSIC = C.music ?? null;
+window.DURATION = C.kind==='ask' ? END : END+1.5;
 window.__ready=Promise.all([document.fonts.ready,...PRE]).then(()=>true);
 function render(t){const a=t<END; play.style.opacity=a?1:0; end.style.opacity=a?0:Math.min(1,(t-END)/0.25); if(a) window.draw(t);}
 </script></body></html>'''

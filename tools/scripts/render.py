@@ -29,8 +29,13 @@ SOUNDS = {
     'ding': lambda: tone([880, 1320, 1760], 1.2, 0.35, 0.32),
 }
 
-def make_audio(events, duration, path):
+def make_audio(events, duration, path, music=None):
     buf = np.zeros(int(SR * (duration + 1.5)))
+    if music is not None:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from music import bed
+        b_ = bed(duration, int(music))
+        buf[:len(b_)] += b_
     for name, at in events:
         s = SOUNDS[name]()
         i = int(SR * at)
@@ -60,13 +65,13 @@ def video(html, w, h, out, fps=30):
     tmp = tempfile.mkdtemp()
     with sync_playwright() as p:
         b, page = open_page(p, html, w, h)
-        dur = page.evaluate('window.DURATION'); events = page.evaluate('window.EVENTS')
+        dur = page.evaluate('window.DURATION'); events = page.evaluate('window.EVENTS'); music = page.evaluate('window.MUSIC ?? null')
         n = int(round(dur * fps))
         for i in range(n):
             page.evaluate(f'render({i / fps})')
             page.screenshot(path=f'{tmp}/f{i:05d}.jpg', type='jpeg', quality=92, clip={'x': 0, 'y': 0, 'width': w, 'height': h})
         b.close()
-    make_audio(events, dur, f'{tmp}/a.wav')
+    make_audio(events, dur, f'{tmp}/a.wav', music)
     subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-framerate', str(fps), '-i', f'{tmp}/f%05d.jpg', '-i', f'{tmp}/a.wav',
                     '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '20', '-preset', 'medium', '-c:a', 'aac', '-b:a', '160k',
                     '-shortest', '-movflags', '+faststart', out], check=True)

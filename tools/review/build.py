@@ -12,11 +12,16 @@ for p in posts:
         days.append((p['day_label'], []))
     days[-1][1].append(p)
 
+def pin_facts(p):
+    if not p.get('primary_keyword'): return ''
+    rows = [('Keyword', p['primary_keyword']), ('Status', p['keyword_status']), ('Template', p['template_family'])]
+    return ''.join(f'<div><dt>{k}</dt><dd>{e(v)}</dd></div>' for k, v in rows)
+
 def card(p):
     i = p['n']; plat = p['channel']; cls = plat.lower()
     target = p.get('board') or p.get('link_note', '')
     cap = (('Title: ' + p['title'] + '\n\n') if plat == 'Pinterest' else '') + p['caption'] + (('\n\nFirst comment: ' + p['firstComment']) if p.get('firstComment') else '')
-    tag = (p['attribution_campaign'] + ' / ' + plat + {'Pinterest': ' (pin link)', 'Facebook': ' (first comment)'}.get(plat, ' (bio link)')) if p.get('attribution_tag_url') else p.get('link_note', '')
+    tag = 'None (no link)' if plat == 'Facebook' and not p.get('firstComment') else (p['attribution_campaign'] + ' / ' + plat + {'Pinterest': ' (pin link)', 'Facebook': ''}.get(plat, ' (bio link)')) if p.get('attribution_tag_url') else p.get('link_note', '')
     slides = ''
     if len(p['media_urls']) > 1:
         slides = '<div class="slides">' + ''.join(f'<a href="{u}" target="_blank" rel="noopener" aria-label="Open slide {k} of post {i}"><img src="thumbs/{p["thumb"][:-4]}_{k-1}.jpg" alt="Slide {k}" width="150" loading="lazy"></a>' for k, u in enumerate(p['media_urls'], 1)) + '</div>'
@@ -26,7 +31,7 @@ def card(p):
     <div class="meta">
       <span class="num">#{i}</span>
       <span class="chip {cls}">{plat}</span>
-      <span class="fmt">{e(p['format'])}</span>{('<span class="chip exp" title="' + e(p.get('experiment_note','')) + '">Experiment</span>') if p.get('experiment') else ''}
+      <span class="fmt">{e(p['format'])}</span>{('<span class="chip exp" title="' + e(p.get('experiment_note','')) + '">' + e(p.get('experiment_tag','Experiment')) + '</span>') if p.get('experiment') else ''}
       <span class="when"><b>{p['time_et']} ET</b> <span class="bucharest">{p['time_bucharest']} Bucharest</span></span>
     </div>
     <p class="cap" id="cap{i}">{e(cap)}</p>{('<p class="exp-note">Experiment: ' + e(p['experiment_note']) + '</p>') if p.get('experiment') else ''}
@@ -35,7 +40,7 @@ def card(p):
     <dl class="facts">
       <div><dt>Book</dt><dd>{e(p['book'])}</dd></div>
       <div><dt>{'Board' if plat == 'Pinterest' else 'Where'}</dt><dd>{e(target)}</dd></div>
-      <div><dt>Tracking</dt><dd>{e(tag)}</dd></div>
+      <div><dt>Tracking</dt><dd>{e(tag)}</dd></div>{pin_facts(p)}
     </dl>
   </div>
 </article>'''
@@ -147,8 +152,8 @@ footer p {{ margin: 0; }}
   {INS_HTML}
   {"".join(sections)}
   <footer>
-    <p>Times: videos on Instagram and Facebook Reels at 8 PM Eastern (5 PM Pacific), the same video as a Pinterest video pin at 9 PM, image pins at 12 PM and 4 PM (Pinterest also at 9 PM), carousels and question posts on Instagram and Facebook at 6 PM. US clocks went back on Sun Nov 1, so Bucharest is 7 hours ahead of Eastern this week.</p>
-    <p>Pinterest links carry Amazon Attribution tags; Facebook posts carry the Facebook tag in the first comment, Instagram uses the bio links. Sales can be traced to each platform.</p>
+    <p>{e(batch.get('footer_times', 'Times are planned in US Eastern and shown with Bucharest time. ' + batch.get('timezone_note', '')))}</p>
+    <p>Pinterest links carry Amazon Attribution tags and Instagram uses the bio links. Facebook posts carry no links unless a card shows one.</p>
   </footer>
 </div>
 <script>
