@@ -148,7 +148,7 @@ footer p {{ margin: 0; }}
   <div class="summary" role="group" aria-label="Week summary">
     <span><b>{len(posts)}</b> posts</span><span><b>{cnt["Pinterest"]}</b> Pinterest</span><span><b>{cnt["Instagram"]}</b> Instagram</span><span><b>{cnt["Facebook"]}</b> Facebook</span><span>Status: <b>{STATUS}</b></span>
   </div>
-  <div class="how"><b>How to approve</b><p>Tell Claude "approve all", or list the numbers to change, for example "change #3 and drop #7". Nothing is scheduled until you approve.</p></div>
+  {'<div class="how"><b>Scheduled</b><p>Approved and queued in Buffer. To change a post, tell Claude its number.</p></div>' if 'scheduled in Buffer (' in STATUS else '<div class="how"><b>How to approve</b><p>Tell Claude "approve all", or list the numbers to change, for example "change #3 and drop #7". Nothing is scheduled until you approve.</p></div>'}
   {INS_HTML}
   {"".join(sections)}
   <footer>

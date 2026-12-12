@@ -2,7 +2,7 @@
  "week": "2026-w51",
  "range": "Mon Dec 14 to Sun Dec 20 2026",
  "timezone_note": "ET = EST (UTC-5); Bucharest = EET (UTC+2). Computed with Python zoneinfo.",
- "status": "Waiting for your approval (nothing is scheduled in Buffer)",
+ "status": "Approved on Dec 12 and scheduled in Buffer (36 posts)",
  "facebookLinksThisMonth": 0,
  "experiment": {
   "variable": "HOOK",
@@ -96,7 +96,8 @@
    "slot": "12:00 PM",
    "image_hash": "93a017c1f84747a50fab75b3d089713cad47c257d730b43400526211494dd47b",
    "thumb": "w51-questions-to-ask-your-parents-about-life.jpg",
-   "n": 1
+   "n": 1,
+   "buffer_post_id": "6b1d327e6424bceeb21303eb"
   },
   {
    "channel": "Instagram",
@@ -123,7 +124,8 @@
    "experiment": true,
    "experiment_tag": "EXP-HOOK-STATEMENT",
    "experiment_note": "Opening hook is a statement. Compare share rate and average watch time with the question hooks.",
-   "n": 2
+   "n": 2,
+   "buffer_post_id": "6b1d327ff30f22d706c1deb0"
   },
   {
    "channel": "Facebook",
@@ -150,7 +152,8 @@
    "experiment": true,
    "experiment_tag": "EXP-HOOK-STATEMENT",
    "experiment_note": "Opening hook is a statement. Compare share rate and average watch time with the question hooks.",
-   "n": 3
+   "n": 3,
+   "buffer_post_id": "6b1d327fbc9ba00e3262026f"
   },
   {
    "channel": "Pinterest",
@@ -192,7 +195,8 @@
    "experiment": true,
    "experiment_tag": "EXP-PIN-FORMAT-VIDEO",
    "experiment_note": "Video pin next to static pins: impressions and pin clicks after 2-3 weeks.",
-   "n": 4
+   "n": 4,
+   "buffer_post_id": "6b1d3280eb81417f37066d95"
   },
   {
    "channel": "Pinterest",
@@ -229,7 +233,8 @@
    "slot": "12:00 PM",
    "image_hash": "bdb578a41737fc3cc9ca15da04315ffe29ab6410027d377efdf07d88d93700e8",
    "thumb": "w51-trivia-questions-and-answers-for-seniors-golden-girls.jpg",
-   "n": 5
+   "n": 5,
+   "buffer_post_id": "6b1d32c86424bceeb2131335"
   },
   {
    "channel": "Instagram",
@@ -252,7 +257,8 @@
    "audio": "original synthesised music bed (tools/scripts/music.py, seed 0)",
    "thumb": "w51-tue-ask-couples.jpg",
    "thumbnailOffset": 1000,
-   "n": 6
+   "n": 6,
+   "buffer_post_id": "6b1d32c8bc9ba00e3262102d"
   },
   {
    "channel": "Facebook",
@@ -275,7 +281,8 @@
    "audio": "original synthesised music bed (tools/scripts/music.py, seed 0)",
    "thumb": "w51-tue-ask-couples.jpg",
    "thumbnailOffset": 1000,
-   "n": 7
+   "n": 7,
+   "buffer_post_id": "6b1d32c8669944ad5fce1e39"
   },
   {
    "channel": "Instagram",
@@ -301,7 +308,8 @@
    "experiment": true,
    "experiment_tag": "EXP-HOOK-QUESTION",
    "experiment_note": "Opening hook is a question. Compare share rate and average watch time with the statement hooks.",
-   "n": 8
+   "n": 8,
+   "buffer_post_id": "6b1d32c9eb81417f370681b6"
   },
   {
    "channel": "Facebook",
@@ -327,7 +335,8 @@
    "experiment": true,
    "experiment_tag": "EXP-HOOK-QUESTION",
    "experiment_note": "Opening hook is a question. Compare share rate and average watch time with the statement hooks.",
-   "n": 9
+   "n": 9,
+   "buffer_post_id": "6b1d32c9e4127730e159f4c7"
   },
   {
    "channel": "Pinterest",
@@ -364,7 +373,8 @@
    "slot": "9:00 PM",
    "image_hash": "27414dc37d877dd73073202f9754fed941a051a945bfe573f80ade998f4a6240",
    "thumb": "w51-valentines-gifts-for-him-couples-question-book.jpg",
-   "n": 10
+   "n": 10,
+   "buffer_post_id": "6b1d32c9bc9ba00e3262102f"
   },
   {
    "channel": "Pinterest",
@@ -401,7 +411,8 @@
    "slot": "12:00 PM",
    "image_hash": "aeb1a190804ee80ee88aa4540ba814deaf0d795a04143eea4fe1a71366f13f7a",
    "thumb": "w51-trivia-questions-and-answers-for-adults-list.jpg",
-   "n": 11
+   "n": 11,
+   "buffer_post_id": "6b1d32cabc9ba00e32621031"
   },
   {
    "channel": "Instagram",
@@ -424,7 +435,8 @@
    "audio": "original synthesised music bed (tools/scripts/music.py, seed 1)",
    "thumb": "w51-wed-parents-list.jpg",
    "thumbnailOffset": 1000,
-   "n": 12
+   "n": 12,
+   "buffer_post_id": "6b1d32caf30f22d706c1efc9"
   },
   {
    "channel": "Facebook",
@@ -447,7 +459,8 @@
    "audio": "original synthesised music bed (tools/scripts/music.py, seed 1)",
    "thumb": "w51-wed-parents-list.jpg",
    "thumbnailOffset": 1000,
-   "n": 13
+   "n": 13,
+   "buffer_post_id": "6b1d32cbeb81417f370681b9"
   },
   {
    "channel": "Pinterest",
@@ -484,7 +497,8 @@
    "slot": "9:00 PM",
    "image_hash": "8363415bd444b3d494e546ac982c4a086bace8c82f51db1ba31cd512856b7940",
    "thumb": "w51-journal-prompts-for-self-discovery-new-year.jpg",
-   "n": 14
+   "n": 14,
+   "buffer_post_id": "6b1d32cbeb81417f370681ba"
   },
   {
    "channel": "Pinterest",
@@ -521,7 +535,8 @@
    "slot": "12:00 PM",
    "image_hash": "d5d1ae401e5cac5675d35272888f43741cf64e0da70fb28a79e2f4abf0957047",
    "thumb": "w51-gifts-for-grandma-who-has-everything-maze-book.jpg",
-   "n": 15
+   "n": 15,
+   "buffer_post_id": "6b1d32cbbc9ba00e32621033"
   },
   {
    "channel": "Instagram",
@@ -548,7 +563,8 @@
    "audio": "none: Buffer cannot attach music to a carousel",
    "thumb": "w51-carousel-parents.jpg",
    "photo_file": "family-tea-photo-album.jpg",
-   "n": 16
+   "n": 16,
+   "buffer_post_id": "6b1d32ccbc9ba00e32621034"
   },
   {
    "channel": "Facebook",
@@ -572,7 +588,8 @@
    "thumb": "w51-carousel-parents-slideshow.jpg",
    "thumbnailOffset": 1000,
    "photo_file": "family-tea-photo-album.jpg",
-   "n": 17
+   "n": 17,
+   "buffer_post_id": "6b1d32ccf30f22d706c1efcc"
   },
   {
    "channel": "Instagram",
@@ -599,7 +616,8 @@
    "experiment": true,
    "experiment_tag": "EXP-HOOK-QUESTION",
    "experiment_note": "Opening hook is a question. Compare share rate and average watch time with the statement hooks.",
-   "n": 18
+   "n": 18,
+   "buffer_post_id": "6b1d32cdbc9ba00e32621036"
   },
   {
    "channel": "Facebook",
@@ -626,7 +644,8 @@
    "experiment": true,
    "experiment_tag": "EXP-HOOK-QUESTION",
    "experiment_note": "Opening hook is a question. Compare share rate and average watch time with the statement hooks.",
-   "n": 19
+   "n": 19,
+   "buffer_post_id": "6b1d32cd669944ad5fce1e67"
   },
   {
    "channel": "Pinterest",
@@ -663,7 +682,8 @@
    "slot": "9:00 PM",
    "image_hash": "ec263260493afed9edf351382cee2a9618272c00e541747931f3dcf0ab1ff0ba",
    "thumb": "w51-questions-to-ask-your-mom-about-her-life.jpg",
-   "n": 20
+   "n": 20,
+   "buffer_post_id": "6b1d32cdbc9ba00e32621037"
   },
   {
    "channel": "Pinterest",
@@ -700,7 +720,8 @@
    "slot": "12:00 PM",
    "image_hash": "3d4c463328cccee4c121299414565639add2d289e9885e776efcdcda5ab68c08",
    "thumb": "w51-gifts-for-grandparents-from-grandkids-trivia-book.jpg",
-   "n": 21
+   "n": 21,
+   "buffer_post_id": "6b1d32cef30f22d706c1f282"
   },
   {
    "channel": "Instagram",
@@ -723,7 +744,8 @@
    "audio": "original synthesised music bed (tools/scripts/music.py, seed 2)",
    "thumb": "w51-fri-ask-aboutme.jpg",
    "thumbnailOffset": 1000,
-   "n": 22
+   "n": 22,
+   "buffer_post_id": "6b1d32cee4127730e159f4e0"
   },
   {
    "channel": "Facebook",
@@ -746,7 +768,8 @@
    "audio": "original synthesised music bed (tools/scripts/music.py, seed 2)",
    "thumb": "w51-fri-ask-aboutme.jpg",
    "thumbnailOffset": 1000,
-   "n": 23
+   "n": 23,
+   "buffer_post_id": "6b1d32cf6424bceeb21317b8"
   },
   {
    "channel": "Instagram",
@@ -772,7 +795,8 @@
    "experiment": true,
    "experiment_tag": "EXP-HOOK-STATEMENT",
    "experiment_note": "Opening hook is a statement. Compare share rate and average watch time with the question hooks.",
-   "n": 24
+   "n": 24,
+   "buffer_post_id": "6b1d32cff30f22d706c1f284"
   },
   {
    "channel": "Facebook",
@@ -798,7 +822,8 @@
    "experiment": true,
    "experiment_tag": "EXP-HOOK-STATEMENT",
    "experiment_note": "Opening hook is a statement. Compare share rate and average watch time with the question hooks.",
-   "n": 25
+   "n": 25,
+   "buffer_post_id": "6b1d32d06424bceeb21317dc"
   },
   {
    "channel": "Pinterest",
@@ -835,7 +860,8 @@
    "slot": "9:00 PM",
    "image_hash": "c5641dd6c6206387d970410d2ca217fc4b6d2564f5dcfec768c69ea8fe7e4e0c",
    "thumb": "w51-questions-for-couples-to-reconnect.jpg",
-   "n": 26
+   "n": 26,
+   "buffer_post_id": "6b1d32d0eb81417f3706853e"
   },
   {
    "channel": "Pinterest",
@@ -872,7 +898,8 @@
    "slot": "12:00 PM",
    "image_hash": "88aa071364fd3b53b1d85299519b27dad87a39134ec228c8b4e1308e999755fa",
    "thumb": "w51-questions-to-ask-yourself-new-year-journal.jpg",
-   "n": 27
+   "n": 27,
+   "buffer_post_id": "6b1d32d1bc9ba00e32621264"
   },
   {
    "channel": "Instagram",
@@ -899,7 +926,8 @@
    "audio": "none: Buffer cannot attach music to a carousel",
    "thumb": "w51-carousel-couples.jpg",
    "photo_file": "couple-coffee-kitchen.jpg",
-   "n": 28
+   "n": 28,
+   "buffer_post_id": "6b1d32d16424bceeb21317df"
   },
   {
    "channel": "Facebook",
@@ -923,7 +951,8 @@
    "thumb": "w51-carousel-couples-slideshow.jpg",
    "thumbnailOffset": 1000,
    "photo_file": "couple-coffee-kitchen.jpg",
-   "n": 29
+   "n": 29,
+   "buffer_post_id": "6b1d32d2bc9ba00e32621266"
   },
   {
    "channel": "Instagram",
@@ -949,7 +978,8 @@
    "experiment": true,
    "experiment_tag": "EXP-HOOK-QUESTION",
    "experiment_note": "Opening hook is a question. Compare share rate and average watch time with the statement hooks.",
-   "n": 30
+   "n": 30,
+   "buffer_post_id": "6b1d32d2669944ad5fce1fbf"
   },
   {
    "channel": "Facebook",
@@ -975,7 +1005,8 @@
    "experiment": true,
    "experiment_tag": "EXP-HOOK-QUESTION",
    "experiment_note": "Opening hook is a question. Compare share rate and average watch time with the statement hooks.",
-   "n": 31
+   "n": 31,
+   "buffer_post_id": "6b1d32d2bc9ba00e326212be"
   },
   {
    "channel": "Pinterest",
@@ -1015,7 +1046,8 @@
    "experiment": true,
    "experiment_tag": "EXP-PIN-TEMPLATE-E",
    "experiment_note": "Stock photo scene pin next to rendered pins.",
-   "n": 32
+   "n": 32,
+   "buffer_post_id": "6b1d32d3e4127730e159f51e"
   },
   {
    "channel": "Pinterest",
@@ -1052,7 +1084,8 @@
    "slot": "12:00 PM",
    "image_hash": "2fa288f9242e779fb1e121abe7afa241a8dca08fe6ca808c2c11e0dbb4879f2c",
    "thumb": "w51-questions-to-ask-your-grandparents-before-its-too-late.jpg",
-   "n": 33
+   "n": 33,
+   "buffer_post_id": "6b1d32d3e4127730e159f51f"
   },
   {
    "channel": "Instagram",
@@ -1079,7 +1112,8 @@
    "experiment": true,
    "experiment_tag": "EXP-HOOK-STATEMENT",
    "experiment_note": "Opening hook is a statement. Compare share rate and average watch time with the question hooks.",
-   "n": 34
+   "n": 34,
+   "buffer_post_id": "6b1d32d3bc9ba00e326212c0"
   },
   {
    "channel": "Facebook",
@@ -1106,7 +1140,8 @@
    "experiment": true,
    "experiment_tag": "EXP-HOOK-STATEMENT",
    "experiment_note": "Opening hook is a statement. Compare share rate and average watch time with the question hooks.",
-   "n": 35
+   "n": 35,
+   "buffer_post_id": "6b1d32d4669944ad5fce1fc2"
   },
   {
    "channel": "Pinterest",
@@ -1148,7 +1183,8 @@
    "experiment": true,
    "experiment_tag": "EXP-PIN-FORMAT-VIDEO",
    "experiment_note": "Video pin next to static pins: impressions and pin clicks after 2-3 weeks.",
-   "n": 36
+   "n": 36,
+   "buffer_post_id": "6b1d32d4e4127730e159f521"
   }
  ],
  "footer_times": "Times are planned in US Eastern and shown with Bucharest time (7 hours ahead this week). Last week's page (Dec 7 to 13) is replaced by this one; its posts are kept in batches/2026-w50.json."
