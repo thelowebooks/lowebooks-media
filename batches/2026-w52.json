@@ -2,7 +2,7 @@
  "week": "2026-w52",
  "range": "Mon Dec 21 to Sun Dec 27 2026",
  "timezone_note": "ET = EST (UTC-5); Bucharest = EET (UTC+2). Computed with Python zoneinfo.",
- "status": "Waiting for your approval (nothing is scheduled in Buffer)",
+ "status": "Approved Dec 19 (44 posts)",
  "facebookLinksThisMonth": 0,
  "experiment": {
   "variable": "QCOUNT",
@@ -12,11 +12,11 @@
   },
   "measure": "share rate and average watch time, Instagram and Facebook"
  },
- "lede": "Times are US Eastern first, Bucharest second. Tap a thumbnail to open the full video or image. Instagram and Facebook get the same videos with separate captions. No maze posts this week: every maze we have has been used.",
+ "lede": "Times are US Eastern first, Bucharest second. Tap a thumbnail to open the full video or image. Mazes this week come from the new generator (tools/scripts/maze_gen.py), so they are new but not from the book.",
  "insights": {
   "data_note": "Pulled from Buffer on Sat Dec 19: 143 Lowe Books posts from Nov 23 on. Posts under 24 h old are left out of medians. Small sample, so these are hints. Buffer gives no follower count, skip rate or non-follower share, and no Amazon Attribution sales data was available.",
   "adjustments": [
-   "NO MAZES THIS WEEK: all 24 mazes we have are used and the maze book PDF is not available to me. Mazes were the best Instagram series (median 129 views, 4.9 s average watch, 20 posts). Attach the PDF to get new ones.",
+   "MAZES: all 24 book mazes were used, so 3 new maze reels (square, circle, hexagon) use mazes made by the new generator. They are not from the book, so captions never say the maze or solution is in the book.",
    "MORE: Memory Lane quizzes (median 106 views on Instagram, best Facebook reach at 282) and Random Knowledge quick trivia (Facebook reach 241).",
    "CHANGED: carousels and single images show 0 views in Buffer, so each carousel also goes to Facebook as an 11 s slideshow reel. Only 2 carousels this week, both built to be saved.",
    "FACEBOOK: no Amazon links or link comments (December is over the cap of 2). Posts name the book to search for.",
@@ -404,6 +404,53 @@
   },
   {
    "channel": "Instagram",
+   "due_et": "2026-12-23T13:00:00-05:00",
+   "due_bucharest": "2026-12-23T20:00:00+02:00",
+   "day_label": "Wed Dec 23",
+   "time_et": "1:00 PM",
+   "time_bucharest": "Wed 20:00",
+   "book": "Easy Maze Puzzle Book for Seniors",
+   "asin": "B0CP3FKPDW",
+   "attribution_campaign": "LB-Mazes",
+   "format": "Reel 15s · maze beat-the-clock (square, generated)",
+   "series": "Maze of the Day",
+   "media_urls": [
+    "https://thelowebooks.github.io/lowebooks-media/2026-w52/wed-maze-square.mp4"
+   ],
+   "audio": "sound effects only (ticks and ding, made in tools/scripts)",
+   "thumb": "w52-wed-maze-square.jpg",
+   "thumbnailOffset": 1000,
+   "generated_maze": true,
+   "caption": "Square maze for adults: can you get from the green dot to the red dot in 10 seconds? 🧩\n\nThe solution draws itself at the end. Send this to your puzzle friend.\n\nFollow @thelowebooks for a new maze every few days.\n\nLink in bio.\n\n#mazepuzzle #brainteasers #puzzlesforadults #screenfree",
+   "link_note": "Link in bio",
+   "attribution_tag_url": "https://www.amazon.com/Easy-Maze-Puzzle-Book-Seniors/dp/B0CP3FKPDW/?maas=maas_adg_25F011A818A85AAD95FE1355876C3342_afap_abs&ref_=aa_maas&tag=maas",
+   "n": 12
+  },
+  {
+   "channel": "Facebook",
+   "due_et": "2026-12-23T13:00:00-05:00",
+   "due_bucharest": "2026-12-23T20:00:00+02:00",
+   "day_label": "Wed Dec 23",
+   "time_et": "1:00 PM",
+   "time_bucharest": "Wed 20:00",
+   "book": "Easy Maze Puzzle Book for Seniors",
+   "asin": "B0CP3FKPDW",
+   "attribution_campaign": "LB-Mazes",
+   "format": "Reel 15s · maze beat-the-clock (square, generated)",
+   "series": "Maze of the Day",
+   "media_urls": [
+    "https://thelowebooks.github.io/lowebooks-media/2026-w52/wed-maze-square.mp4"
+   ],
+   "audio": "sound effects only (ticks and ding, made in tools/scripts)",
+   "thumb": "w52-wed-maze-square.jpg",
+   "thumbnailOffset": 1000,
+   "generated_maze": true,
+   "caption": "Square maze for adults: can you get from the green dot to the red dot in 10 seconds? 🧩 The solution shows at the end.\n\nMore mazes like it: search Rann Lowe Easy Maze Puzzle Book for Seniors on Amazon.\n\n#mazes #puzzles #seniors",
+   "link_note": "No link this month (name the book)",
+   "n": 13
+  },
+  {
+   "channel": "Instagram",
    "due_et": "2026-12-23T18:00:00-05:00",
    "due_bucharest": "2026-12-24T01:00:00+02:00",
    "day_label": "Wed Dec 23",
@@ -426,7 +473,7 @@
    "thumb": "w52-wed-carousel-memory.jpg",
    "link_note": "Link in bio",
    "attribution_tag_url": "https://www.amazon.com/Memory-Lane-Trivia-Book-Seniors/dp/B0CFCPF76B?maas=maas_adg_1903A0FC8E42DDFB297B7DCF078E2442_afap_abs&ref_=aa_maas&tag=maas",
-   "n": 12
+   "n": 14
   },
   {
    "channel": "Facebook",
@@ -448,7 +495,7 @@
    "thumb": "w52-wed-carousel-memory-slideshow.jpg",
    "thumbnailOffset": 1000,
    "link_note": "No link this month (name the book)",
-   "n": 13
+   "n": 15
   },
   {
    "channel": "Instagram",
@@ -474,7 +521,7 @@
    "experiment_note": "Multi-question reel (3-question list or 2 quiz questions). Compare share rate and average watch time with the single-question reels (Mon, Fri, Sat, Sun).",
    "link_note": "Link in bio",
    "attribution_tag_url": "https://www.amazon.com/Random-Knowledge-Trivia-Book-Chronicles/dp/B0DTKGCK6N?maas=maas_adg_6C622528743027C213D57F0E764093B8_afap_abs&ref_=aa_maas&tag=maas",
-   "n": 14
+   "n": 16
   },
   {
    "channel": "Facebook",
@@ -499,7 +546,7 @@
    "experiment_tag": "EXP-QCOUNT-MULTI",
    "experiment_note": "Multi-question reel (3-question list or 2 quiz questions). Compare share rate and average watch time with the single-question reels (Mon, Fri, Sat, Sun).",
    "link_note": "No link this month (name the book)",
-   "n": 15
+   "n": 17
   },
   {
    "channel": "Pinterest",
@@ -540,7 +587,7 @@
    "experiment": true,
    "experiment_tag": "EXP-PIN-KEYWORD-CANDIDATE",
    "experiment_note": "Candidate keyword test (status candidate). Compare impressions with the suggest keywords.",
-   "n": 16
+   "n": 18
   },
   {
    "channel": "Pinterest",
@@ -583,7 +630,7 @@
    "experiment": true,
    "experiment_tag": "EXP-PIN-FORMAT-VIDEO",
    "experiment_note": "Video pin. Compare impressions and saves with static pins at the same slots.",
-   "n": 17
+   "n": 19
   },
   {
    "channel": "Instagram",
@@ -606,7 +653,7 @@
    "thumbnailOffset": 1000,
    "link_note": "Link in bio",
    "attribution_tag_url": "https://www.amazon.com/300-Questions-Ask-Your-Parents/dp/B0CTGF2LFD/?maas=maas_adg_C831801A086276355134BECAE4DF5D71_afap_abs&ref_=aa_maas&tag=maas",
-   "n": 18
+   "n": 20
   },
   {
    "channel": "Facebook",
@@ -628,7 +675,7 @@
    "thumb": "w52-thu-qreel-parents.jpg",
    "thumbnailOffset": 1000,
    "link_note": "No link this month (name the book)",
-   "n": 19
+   "n": 21
   },
   {
    "channel": "Instagram",
@@ -654,7 +701,7 @@
    "experiment_note": "Multi-question reel (3-question list or 2 quiz questions). Compare share rate and average watch time with the single-question reels (Mon, Fri, Sat, Sun).",
    "link_note": "Link in bio",
    "attribution_tag_url": "https://www.amazon.com/Memory-Lane-Trivia-Book-Seniors/dp/B0CFCPF76B?maas=maas_adg_1903A0FC8E42DDFB297B7DCF078E2442_afap_abs&ref_=aa_maas&tag=maas",
-   "n": 20
+   "n": 22
   },
   {
    "channel": "Facebook",
@@ -679,7 +726,7 @@
    "experiment_tag": "EXP-QCOUNT-MULTI",
    "experiment_note": "Multi-question reel (3-question list or 2 quiz questions). Compare share rate and average watch time with the single-question reels (Mon, Fri, Sat, Sun).",
    "link_note": "No link this month (name the book)",
-   "n": 21
+   "n": 23
   },
   {
    "channel": "Pinterest",
@@ -717,7 +764,7 @@
    "slot": "9:00 PM",
    "image_hash": "81a439519dbfba2b986db150046b26cdf1a8af07ec4736af885572c6daa1e1e8",
    "thumb": "w52-questions-for-couples-to-ask-each-other-list.jpg",
-   "n": 22
+   "n": 24
   },
   {
    "channel": "Pinterest",
@@ -755,7 +802,54 @@
    "slot": "12:00 PM",
    "image_hash": "d92a94ea9666c140e6f13344af58c5c54ea08bbf79a826261bb331e480754d63",
    "thumb": "w52-old-movie-trivia-for-seniors-classic-films-page.jpg",
-   "n": 23
+   "n": 25
+  },
+  {
+   "channel": "Instagram",
+   "due_et": "2026-12-25T13:00:00-05:00",
+   "due_bucharest": "2026-12-25T20:00:00+02:00",
+   "day_label": "Fri Dec 25",
+   "time_et": "1:00 PM",
+   "time_bucharest": "Fri 20:00",
+   "book": "Easy Maze Puzzle Book for Seniors",
+   "asin": "B0CP3FKPDW",
+   "attribution_campaign": "LB-Mazes",
+   "format": "Reel 15s · maze beat-the-clock (circle, generated)",
+   "series": "Maze of the Day",
+   "media_urls": [
+    "https://thelowebooks.github.io/lowebooks-media/2026-w52/fri-maze-circle.mp4"
+   ],
+   "audio": "sound effects only (ticks and ding, made in tools/scripts)",
+   "thumb": "w52-fri-maze-circle.jpg",
+   "thumbnailOffset": 1000,
+   "generated_maze": true,
+   "caption": "Circle maze puzzle for adults: 10 seconds, green dot to red dot. 🧩\n\nThe solution draws itself at the end. Send this to your puzzle friend.\n\nFollow @thelowebooks for a new maze every few days.\n\nLink in bio.\n\n#mazepuzzle #brainteasers #puzzlesforadults #screenfree",
+   "link_note": "Link in bio",
+   "attribution_tag_url": "https://www.amazon.com/Easy-Maze-Puzzle-Book-Seniors/dp/B0CP3FKPDW/?maas=maas_adg_25F011A818A85AAD95FE1355876C3342_afap_abs&ref_=aa_maas&tag=maas",
+   "n": 26
+  },
+  {
+   "channel": "Facebook",
+   "due_et": "2026-12-25T13:00:00-05:00",
+   "due_bucharest": "2026-12-25T20:00:00+02:00",
+   "day_label": "Fri Dec 25",
+   "time_et": "1:00 PM",
+   "time_bucharest": "Fri 20:00",
+   "book": "Easy Maze Puzzle Book for Seniors",
+   "asin": "B0CP3FKPDW",
+   "attribution_campaign": "LB-Mazes",
+   "format": "Reel 15s · maze beat-the-clock (circle, generated)",
+   "series": "Maze of the Day",
+   "media_urls": [
+    "https://thelowebooks.github.io/lowebooks-media/2026-w52/fri-maze-circle.mp4"
+   ],
+   "audio": "sound effects only (ticks and ding, made in tools/scripts)",
+   "thumb": "w52-fri-maze-circle.jpg",
+   "thumbnailOffset": 1000,
+   "generated_maze": true,
+   "caption": "Circle maze puzzle for adults: 10 seconds, green dot to red dot. 🧩 The solution shows at the end.\n\nMore mazes like it: search Rann Lowe Easy Maze Puzzle Book for Seniors on Amazon.\n\n#mazes #puzzles #seniors",
+   "link_note": "No link this month (name the book)",
+   "n": 27
   },
   {
    "channel": "Instagram",
@@ -781,7 +875,7 @@
    "experiment_note": "Single-question reel. Compare share rate and average watch time with the multi-question reels (Tue, Wed, Thu).",
    "link_note": "Link in bio",
    "attribution_tag_url": "https://www.amazon.com/300-Questions-Ask-Your-Parents/dp/B0CTGF2LFD/?maas=maas_adg_C831801A086276355134BECAE4DF5D71_afap_abs&ref_=aa_maas&tag=maas",
-   "n": 24
+   "n": 28
   },
   {
    "channel": "Facebook",
@@ -806,7 +900,7 @@
    "experiment_tag": "EXP-QCOUNT-1",
    "experiment_note": "Single-question reel. Compare share rate and average watch time with the multi-question reels (Tue, Wed, Thu).",
    "link_note": "No link this month (name the book)",
-   "n": 25
+   "n": 29
   },
   {
    "channel": "Pinterest",
@@ -844,7 +938,7 @@
    "slot": "9:00 PM",
    "image_hash": "57e02c684cf0a9e25dd167d539c12ad8d6f93d6a8e49b40bc862e3caf763c120",
    "thumb": "w52-get-to-know-yourself-questions-favorites-list.jpg",
-   "n": 26
+   "n": 30
   },
   {
    "channel": "Pinterest",
@@ -887,7 +981,54 @@
    "experiment": true,
    "experiment_tag": "EXP-PIN-FORMAT-VIDEO",
    "experiment_note": "Video pin. Compare impressions and saves with static pins at the same slots.",
-   "n": 27
+   "n": 31
+  },
+  {
+   "channel": "Instagram",
+   "due_et": "2026-12-26T13:00:00-05:00",
+   "due_bucharest": "2026-12-26T20:00:00+02:00",
+   "day_label": "Sat Dec 26",
+   "time_et": "1:00 PM",
+   "time_bucharest": "Sat 20:00",
+   "book": "Easy Maze Puzzle Book for Seniors",
+   "asin": "B0CP3FKPDW",
+   "attribution_campaign": "LB-Mazes",
+   "format": "Reel 15s · maze beat-the-clock (hexagon, generated)",
+   "series": "Maze of the Day",
+   "media_urls": [
+    "https://thelowebooks.github.io/lowebooks-media/2026-w52/sat-maze-hexagon.mp4"
+   ],
+   "audio": "sound effects only (ticks and ding, made in tools/scripts)",
+   "thumb": "w52-sat-maze-hexagon.jpg",
+   "thumbnailOffset": 1000,
+   "generated_maze": true,
+   "caption": "Hexagon maze puzzle: 10 seconds, green dot to red dot. 🧩\n\nThe solution draws itself at the end. Send this to your puzzle friend.\n\nFollow @thelowebooks for a new maze every few days.\n\nLink in bio.\n\n#mazepuzzle #brainteasers #puzzlesforadults #screenfree",
+   "link_note": "Link in bio",
+   "attribution_tag_url": "https://www.amazon.com/Easy-Maze-Puzzle-Book-Seniors/dp/B0CP3FKPDW/?maas=maas_adg_25F011A818A85AAD95FE1355876C3342_afap_abs&ref_=aa_maas&tag=maas",
+   "n": 32
+  },
+  {
+   "channel": "Facebook",
+   "due_et": "2026-12-26T13:00:00-05:00",
+   "due_bucharest": "2026-12-26T20:00:00+02:00",
+   "day_label": "Sat Dec 26",
+   "time_et": "1:00 PM",
+   "time_bucharest": "Sat 20:00",
+   "book": "Easy Maze Puzzle Book for Seniors",
+   "asin": "B0CP3FKPDW",
+   "attribution_campaign": "LB-Mazes",
+   "format": "Reel 15s · maze beat-the-clock (hexagon, generated)",
+   "series": "Maze of the Day",
+   "media_urls": [
+    "https://thelowebooks.github.io/lowebooks-media/2026-w52/sat-maze-hexagon.mp4"
+   ],
+   "audio": "sound effects only (ticks and ding, made in tools/scripts)",
+   "thumb": "w52-sat-maze-hexagon.jpg",
+   "thumbnailOffset": 1000,
+   "generated_maze": true,
+   "caption": "Hexagon maze puzzle: 10 seconds, green dot to red dot. 🧩 The solution shows at the end.\n\nMore mazes like it: search Rann Lowe Easy Maze Puzzle Book for Seniors on Amazon.\n\n#mazes #puzzles #seniors",
+   "link_note": "No link this month (name the book)",
+   "n": 33
   },
   {
    "channel": "Instagram",
@@ -913,7 +1054,7 @@
    "thumb": "w52-sat-carousel-couples.jpg",
    "link_note": "Link in bio",
    "attribution_tag_url": "https://www.amazon.com/300-Questions-Couples-Should-Ask/dp/B0CSF92QC9/?maas=maas_adg_089F2A3FC14CF52E2592D4194A69F516_afap_abs&ref_=aa_maas&tag=maas",
-   "n": 28
+   "n": 34
   },
   {
    "channel": "Facebook",
@@ -935,7 +1076,7 @@
    "thumb": "w52-sat-carousel-couples-slideshow.jpg",
    "thumbnailOffset": 1000,
    "link_note": "No link this month (name the book)",
-   "n": 29
+   "n": 35
   },
   {
    "channel": "Instagram",
@@ -961,7 +1102,7 @@
    "experiment_note": "Single-question reel. Compare share rate and average watch time with the multi-question reels (Tue, Wed, Thu).",
    "link_note": "Link in bio",
    "attribution_tag_url": "https://www.amazon.com/300-Questions-About-Me-Yourself/dp/B0CFZGWJYT/?maas=maas_adg_F86D9784DE1215CA0EA93FBCF337B70A_afap_abs&ref_=aa_maas&tag=maas",
-   "n": 30
+   "n": 36
   },
   {
    "channel": "Facebook",
@@ -986,7 +1127,7 @@
    "experiment_tag": "EXP-QCOUNT-1",
    "experiment_note": "Single-question reel. Compare share rate and average watch time with the multi-question reels (Tue, Wed, Thu).",
    "link_note": "No link this month (name the book)",
-   "n": 31
+   "n": 37
   },
   {
    "channel": "Pinterest",
@@ -1024,7 +1165,7 @@
    "slot": "9:00 PM",
    "image_hash": "3d5f2016cbc217bd3a7c3c363f5763e246deaffc30db103c8eb0127e56b9916c",
    "thumb": "w52-activities-for-seniors-at-home-large-print-mazes-photo.jpg",
-   "n": 32
+   "n": 38
   },
   {
    "channel": "Pinterest",
@@ -1062,7 +1203,7 @@
    "slot": "12:00 PM",
    "image_hash": "29ee3dbba567ce4fb33073017696ef301eabc8239a59b3f8a0f912f7a63fcb21",
    "thumb": "w52-questions-to-ask-your-grandparents-about-their-life-photo.jpg",
-   "n": 33
+   "n": 39
   },
   {
    "channel": "Instagram",
@@ -1085,7 +1226,7 @@
    "thumbnailOffset": 1000,
    "link_note": "Link in bio",
    "attribution_tag_url": "https://www.amazon.com/300-Questions-About-Me-Yourself/dp/B0CFZGWJYT/?maas=maas_adg_F86D9784DE1215CA0EA93FBCF337B70A_afap_abs&ref_=aa_maas&tag=maas",
-   "n": 34
+   "n": 40
   },
   {
    "channel": "Facebook",
@@ -1107,7 +1248,7 @@
    "thumb": "w52-sun-qreel-aboutme.jpg",
    "thumbnailOffset": 1000,
    "link_note": "No link this month (name the book)",
-   "n": 35
+   "n": 41
   },
   {
    "channel": "Instagram",
@@ -1133,7 +1274,7 @@
    "experiment_note": "Single-question reel. Compare share rate and average watch time with the multi-question reels (Tue, Wed, Thu).",
    "link_note": "Link in bio",
    "attribution_tag_url": "https://www.amazon.com/300-Questions-Couples-Should-Ask/dp/B0CSF92QC9/?maas=maas_adg_089F2A3FC14CF52E2592D4194A69F516_afap_abs&ref_=aa_maas&tag=maas",
-   "n": 36
+   "n": 42
   },
   {
    "channel": "Facebook",
@@ -1158,7 +1299,7 @@
    "experiment_tag": "EXP-QCOUNT-1",
    "experiment_note": "Single-question reel. Compare share rate and average watch time with the multi-question reels (Tue, Wed, Thu).",
    "link_note": "No link this month (name the book)",
-   "n": 37
+   "n": 43
   },
   {
    "channel": "Pinterest",
@@ -1196,7 +1337,7 @@
    "slot": "9:00 PM",
    "image_hash": "1ebd5f331f72fa7cd0d47ff1de005fb730ae364bcd244655a5c702ea50d0593d",
    "thumb": "w52-valentines-gifts-for-him-romance-question-photo.jpg",
-   "n": 38
+   "n": 44
   }
  ],
  "footer_times": "Times are planned in US Eastern and shown with Bucharest time (7 hours ahead this week). Last week's page is replaced by this one; its posts are kept in batches/2026-w51.json."
