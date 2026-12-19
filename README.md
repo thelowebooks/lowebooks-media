@@ -13,7 +13,7 @@ https://thelowebooks.github.io/lowebooks-media/
 ## Mazes
 - `tools/maze/pool/<shape>-<nn>/` 24 mazes from Easy Maze Puzzle Book for Seniors (6 each: rectangle, circle, square, hexagon), built with `tools/scripts/maze_pool.py` from the book interior PDF (the PDF is never committed).
 - `tools/work/make_maze.py video ../maze/pool/<name> out.html` makes a 16 s maze video (opens on the maze, 10 s countdown, solution reveal, book card); `make_maze.py pin ...` makes a 1000x1500 maze pin.
-- `tools/scripts/maze_gen.py <outdir> <shape> <number> [seed]` makes new mazes without the book PDF (names like `circle-g01`). They are not in the book: never say a generated maze or its solution is in the book.
+- `tools/scripts/maze_gen.py <outdir> <shape> <number> [seed]` makes new mazes without the book PDF (names like `circle-g01`). They are not in the book: never say a generated maze or its solution is in the book. Standing rule (approved Dec 19): when the unused book mazes in tools/maze/pool run out and the maze book PDF has not been attached, use maze_gen.py for the weekly maze reels (next numbers: g02 and up).
 - Each maze is used once: check `batches/*.json` for maze names already used. When fewer than 6 unused remain, ask Rares for the PDF to build more.
 
 ## Brand system (from week 2026-w50)
