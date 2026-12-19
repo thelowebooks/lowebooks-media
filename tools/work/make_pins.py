@@ -39,9 +39,9 @@ def mc_pin(key, headline, q, opts, prompt='Pick one. Answer in the description.'
     o = ''.join(f'<div class="tile opt"><b>{l}</b><span>{e(t)}</span></div>' for l, t in zip('ABCD', opts))
     return page(key, headline, f'<div class="tile q display" style="font-size:50px;padding:40px 44px">{e(q)}</div><div class="opts">{o}</div>', prompt)
 
-def list_pin(key, headline, items, prompt='Answers in the description.'):
+def list_pin(key, headline, items, prompt='Answers in the description.', fs=None):
     li = ''.join(f'<li><b>{i}</b><span>{e(t)}</span></li>' for i, t in enumerate(items, 1))
-    return page(key, headline, f'<ol class="tile">{li}</ol>', prompt, extra='h1{font-size:76px}')
+    return page(key, headline, f'<ol class="tile">{li}</ol>', prompt, extra='h1{font-size:76px}' + (f'ol li{{font-size:{fs}px}}' if fs else ''))
 
 def maze_pin(key, headline, img, prompt):
     return page(key, headline, f'<div class="tile mz"><img src="{img}"></div>', prompt, extra='h1{font-size:72px}')
@@ -75,17 +75,17 @@ def photo_pin(key, photo, headline, q, prompt, pos='50% 50%', place='bottom', ph
 <div class="prompt">{e(prompt)}</div><div class="by">{e(b['title'])} · by Rann Lowe</div></div>
 <div class="pill bot">{footer()}</div></div></body></html>"""
 
-def page_pin(key, headline, items, prompt, start=1):
+def page_pin(key, headline, items, prompt, start=1, fs=37, lines=2):
     """Template family A: a close-up question set laid out like a page, with writing lines."""
-    li = ''.join(f'<div class="pq"><p><b>{i}.</b> {e(t)}</p><i></i><i></i></div>' for i, t in enumerate(items, start))
+    li = ''.join(f'<div class="pq"><p><b>{i}.</b> {e(t)}</p>' + '<i></i>' * lines + '</div>' for i, t in enumerate(items, start))
     b = BOOKS[key]
     css = """.hd .logo{font-size:26px}.hd .chip{font-size:25px}.ft{font-size:27px}
 .frame{width:1000px;height:1500px;padding:56px 52px 50px;gap:30px}
 h1{font-size:74px;margin:0;color:var(--link)}
 .sheet{flex:1;color:#1E1A16;background:#fff;border-radius:18px;padding:52px 60px;box-shadow:0 14px 40px rgba(30,26,22,.16);display:flex;flex-direction:column;justify-content:space-between}
-.pq p{margin:0;font-size:37px;font-weight:600;line-height:1.3}
+.pq p{margin:0;font-size:FSpx;font-weight:600;line-height:1.3}
 .pq i{display:block;height:39px;border-bottom:2px solid #CFC6AF}
-.under{font-size:29px;font-weight:700}"""
+.under{font-size:29px;font-weight:700}""".replace("FS", str(fs))
     return f"""<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="base.css"><style>{vars_(key)}{CSS}{css}</style></head>
 <body><div class="frame">{header(key)}<h1 class="display">{e(headline)}</h1><div class="sheet bc">{li}</div>
 <div class="under">{e(prompt)} {e(b['title'])}, by Rann Lowe.</div>{footer()}</div></body></html>"""
