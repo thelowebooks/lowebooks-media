@@ -2,7 +2,7 @@
  "week": "2026-w52",
  "range": "Mon Dec 21 to Sun Dec 27 2026",
  "timezone_note": "ET = EST (UTC-5); Bucharest = EET (UTC+2). Computed with Python zoneinfo.",
- "status": "Approved Dec 19 (44 posts)",
+ "status": "Approved and scheduled in Buffer (44 posts)",
  "facebookLinksThisMonth": 0,
  "experiment": {
   "variable": "QCOUNT",
