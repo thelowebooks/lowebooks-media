@@ -2,7 +2,7 @@
  "week": "2026-w53",
  "range": "Mon Dec 28 2026 to Sun Jan 3 2027",
  "timezone_note": "ET = EST (UTC-5); Bucharest = EET (UTC+2). Computed with Python zoneinfo.",
- "status": "Waiting for your approval",
+ "status": "Approved and scheduled in Buffer (43 posts)",
  "facebookLinksThisMonth": 0,
  "experiment": {
   "variable": "MAZEOPEN",
@@ -101,7 +101,8 @@
    "title": "Large Print Mazes for Seniors: Green Dot to Red Dot",
    "alt_text": "Large print maze with a green start dot and a red finish dot on a cream background.",
    "file_name": "p01-large-print-mazes-for-seniors-green-dot.png",
-   "n": 1
+   "n": 1,
+   "buffer_id": "6b2fcb6220526577bbd0712d"
   },
   {
    "channel": "Pinterest",
@@ -140,7 +141,8 @@
    "title": "Couple Games for Date Night: Who Knows Who Better?",
    "alt_text": "A date night game question about how your partner first saved your name in their phone.",
    "file_name": "p15-couple-games-for-date-night-phone-name-question.png",
-   "n": 2
+   "n": 2,
+   "buffer_id": "6b2fcb6373b72b98a424f5ec"
   },
   {
    "channel": "Instagram",
@@ -167,7 +169,8 @@
    "experiment": true,
    "experiment_tag": "EXP-MAZEOPEN-RACE",
    "experiment_note": "Maze opening variant RACE (the solution line moves from the first second). Compare average watch time and views with the STATIC mazes.",
-   "n": 3
+   "n": 3,
+   "buffer_id": "6b2fcb632b0a8710744968cd"
   },
   {
    "channel": "Facebook",
@@ -193,7 +196,8 @@
    "experiment": true,
    "experiment_tag": "EXP-MAZEOPEN-RACE",
    "experiment_note": "Maze opening variant RACE (the solution line moves from the first second). Compare average watch time and views with the STATIC mazes.",
-   "n": 4
+   "n": 4,
+   "buffer_id": "6b2fcb632b0a8710744968ce"
   },
   {
    "channel": "Pinterest",
@@ -233,7 +237,8 @@
    "title": "Journal Prompts for Self Discovery to Start the New Year",
    "alt_text": "Person journaling in a cozy chair with a prompt about the values you hold most dear.",
    "file_name": "p02-journal-prompts-for-self-discovery-new-year-photo.png",
-   "n": 5
+   "n": 5,
+   "buffer_id": "6b2fcb6420526577bbd07146"
   },
   {
    "channel": "Pinterest",
@@ -276,7 +281,8 @@
    "thumbnailOffset": 1000,
    "audio": "original synthesised music (tools/scripts/music.py)",
    "same_file_as_reel": true,
-   "n": 6
+   "n": 6,
+   "buffer_id": "6b2fcb646a8dfd2bf73ee382"
   },
   {
    "channel": "Instagram",
@@ -300,7 +306,8 @@
    "thumbnailOffset": 1000,
    "link_note": "Link in bio",
    "attribution_tag_url": "https://www.amazon.com/300-Questions-Couples-Should-Ask/dp/B0CSF92QC9/?maas=maas_adg_089F2A3FC14CF52E2592D4194A69F516_afap_abs&ref_=aa_maas&tag=maas",
-   "n": 7
+   "n": 7,
+   "buffer_id": "6b2fcb6520526577bbd071fc"
   },
   {
    "channel": "Facebook",
@@ -323,7 +330,8 @@
    "audio": "original synthesised music (tools/scripts/music.py)",
    "thumbnailOffset": 1000,
    "link_note": "No link this month (name the book)",
-   "n": 8
+   "n": 8,
+   "buffer_id": "6b2fcb6520526577bbd071fd"
   },
   {
    "channel": "Pinterest",
@@ -362,7 +370,8 @@
    "title": "Conversation Starters for Couples: Finish My Sentence",
    "alt_text": "Five finish-my-sentence prompts for couples on a raspberry and cream pin.",
    "file_name": "p16-conversation-starters-for-couples-finish-my-sentence.png",
-   "n": 9
+   "n": 9,
+   "buffer_id": "6b2fcb65b240e18b87f7c20a"
   },
   {
    "channel": "Instagram",
@@ -386,7 +395,8 @@
    "thumbnailOffset": 1000,
    "link_note": "Link in bio",
    "attribution_tag_url": "https://www.amazon.com/Memory-Lane-Trivia-Book-Seniors/dp/B0CFCPF76B?maas=maas_adg_1903A0FC8E42DDFB297B7DCF078E2442_afap_abs&ref_=aa_maas&tag=maas",
-   "n": 10
+   "n": 10,
+   "buffer_id": "6b2fcb669150bd720ab631c6"
   },
   {
    "channel": "Facebook",
@@ -409,7 +419,8 @@
    "audio": "original synthesised music (tools/scripts/music.py)",
    "thumbnailOffset": 1000,
    "link_note": "No link this month (name the book)",
-   "n": 11
+   "n": 11,
+   "buffer_id": "6b2fcb666a8dfd2bf73ee384"
   },
   {
    "channel": "Pinterest",
@@ -449,7 +460,8 @@
    "title": "Date Night Ideas at Home: 5 Fun Questions for Two",
    "alt_text": "List of five fun questions for couples on a date night pin.",
    "file_name": "p04-date-night-ideas-at-home-couples-questions-list.png",
-   "n": 12
+   "n": 12,
+   "buffer_id": "6b2fcb6620526577bbd07241"
   },
   {
    "channel": "Pinterest",
@@ -491,7 +503,8 @@
    "file_name": "p05-questions-to-ask-your-parents-about-life-coffee-photo.png",
    "tool": "canva",
    "canva_design_id": "DAHe0CTGjNU",
-   "n": 13
+   "n": 13,
+   "buffer_id": "6b2fcb679150bd720ab631ca"
   },
   {
    "channel": "Instagram",
@@ -518,7 +531,8 @@
    "audio": "none (Buffer cannot attach music: this Instagram channel is not connected through Facebook Login)",
    "link_note": "Link in bio",
    "attribution_tag_url": "https://www.amazon.com/300-Questions-About-Me-Yourself/dp/B0CFZGWJYT/?maas=maas_adg_F86D9784DE1215CA0EA93FBCF337B70A_afap_abs&ref_=aa_maas&tag=maas",
-   "n": 14
+   "n": 14,
+   "buffer_id": "6b2fcb673b7750b7ea043e67"
   },
   {
    "channel": "Facebook",
@@ -541,7 +555,8 @@
    "audio": "original synthesised music (tools/scripts/music.py)",
    "thumbnailOffset": 1000,
    "link_note": "No link this month (name the book)",
-   "n": 15
+   "n": 15,
+   "buffer_id": "6b2fcb689150bd720ab631cc"
   },
   {
    "channel": "Instagram",
@@ -568,7 +583,8 @@
    "experiment": true,
    "experiment_tag": "EXP-MAZEOPEN-STATIC",
    "experiment_note": "Maze opening variant STATIC (still maze with countdown). Compare average watch time and views with the RACE mazes.",
-   "n": 16
+   "n": 16,
+   "buffer_id": "6b2fcb8a3b7750b7ea04456d"
   },
   {
    "channel": "Facebook",
@@ -594,7 +610,8 @@
    "experiment": true,
    "experiment_tag": "EXP-MAZEOPEN-STATIC",
    "experiment_note": "Maze opening variant STATIC (still maze with countdown). Compare average watch time and views with the RACE mazes.",
-   "n": 17
+   "n": 17,
+   "buffer_id": "6b2fcb8ab240e18b87f7d060"
   },
   {
    "channel": "Pinterest",
@@ -634,7 +651,8 @@
    "title": "Trivia Questions and Answers for Adults: Trivia Night Ready",
    "alt_text": "Trivia night pin: 300 multiple choice questions, fun facts for every round, no batteries and no apps.",
    "file_name": "p06-trivia-questions-and-answers-for-adults-trivia-night-gift.png",
-   "n": 18
+   "n": 18,
+   "buffer_id": "6b2fcb8b9150bd720ab641aa"
   },
   {
    "channel": "Pinterest",
@@ -677,7 +695,8 @@
    "experiment": true,
    "experiment_tag": "EXP-PIN-KEYWORD-CANDIDATE",
    "experiment_note": "Candidate keyword phrase from the keyword sheet. Compare impressions with validated and suggest keywords after 6-8 weeks.",
-   "n": 19
+   "n": 19,
+   "buffer_id": "6b2fcb8b73b72b98a4250cf2"
   },
   {
    "channel": "Instagram",
@@ -704,7 +723,8 @@
    "experiment": true,
    "experiment_tag": "EXP-MAZEOPEN-STATIC",
    "experiment_note": "Maze opening variant STATIC (still maze with countdown). Compare average watch time and views with the RACE mazes.",
-   "n": 20
+   "n": 20,
+   "buffer_id": "6b2fcb8b20526577bbd07d12"
   },
   {
    "channel": "Facebook",
@@ -730,7 +750,8 @@
    "experiment": true,
    "experiment_tag": "EXP-MAZEOPEN-STATIC",
    "experiment_note": "Maze opening variant STATIC (still maze with countdown). Compare average watch time and views with the RACE mazes.",
-   "n": 21
+   "n": 21,
+   "buffer_id": "6b2fcb8c9150bd720ab641b5"
   },
   {
    "channel": "Pinterest",
@@ -769,7 +790,8 @@
    "title": "Valentines Gifts for Boyfriend Ideas: A Game for Two",
    "alt_text": "Valentine's gift pin listing the rounds and love coupons in a couple game book.",
    "file_name": "p17-valentines-gifts-for-boyfriend-ideas-couple-game-book.png",
-   "n": 22
+   "n": 22,
+   "buffer_id": "6b2fcb8c3b7750b7ea04458b"
   },
   {
    "channel": "Instagram",
@@ -793,7 +815,8 @@
    "thumbnailOffset": 1000,
    "link_note": "Link in bio",
    "attribution_tag_url": "https://www.amazon.com/300-Questions-About-Me-Yourself/dp/B0CFZGWJYT/?maas=maas_adg_F86D9784DE1215CA0EA93FBCF337B70A_afap_abs&ref_=aa_maas&tag=maas",
-   "n": 23
+   "n": 23,
+   "buffer_id": "6b2fcb8d6a8dfd2bf73ef6c4"
   },
   {
    "channel": "Facebook",
@@ -816,7 +839,8 @@
    "audio": "original synthesised music (tools/scripts/music.py)",
    "thumbnailOffset": 1000,
    "link_note": "No link this month (name the book)",
-   "n": 24
+   "n": 24,
+   "buffer_id": "6b2fcb8db240e18b87f7d20a"
   },
   {
    "channel": "Pinterest",
@@ -856,7 +880,8 @@
    "title": "Questions to Ask Yourself at New Year: 5 Deep Prompts",
    "alt_text": "List of five deep questions to ask yourself at New Year on a pin.",
    "file_name": "p08-questions-to-ask-yourself-new-year-list.png",
-   "n": 25
+   "n": 25,
+   "buffer_id": "6b2fcb8e1190b2fe840eb888"
   },
   {
    "channel": "Pinterest",
@@ -896,7 +921,8 @@
    "title": "Music Trivia for Seniors With Answers: 5 Classic Hits",
    "alt_text": "List of five classic music trivia questions with the answers in the description.",
    "file_name": "p09-music-trivia-for-seniors-with-answers-list.png",
-   "n": 26
+   "n": 26,
+   "buffer_id": "6b2fcb8e1190b2fe840eb889"
   },
   {
    "channel": "Pinterest",
@@ -935,7 +961,8 @@
    "title": "Date Night Questions for Married Couples: 5 to Guess",
    "alt_text": "Five daily-life guessing questions for married couples on a date night pin.",
    "file_name": "p18-date-night-questions-for-married-couples-daily-life.png",
-   "n": 27
+   "n": 27,
+   "buffer_id": "6b2fcb8f1190b2fe840eb8a8"
   },
   {
    "channel": "Instagram",
@@ -959,7 +986,8 @@
    "thumbnailOffset": 1000,
    "link_note": "Link in bio",
    "attribution_tag_url": "https://www.amazon.com/Random-Knowledge-Trivia-Book-Chronicles/dp/B0DTKGCK6N?maas=maas_adg_6C622528743027C213D57F0E764093B8_afap_abs&ref_=aa_maas&tag=maas",
-   "n": 28
+   "n": 28,
+   "buffer_id": "6b2fcb8f2b0a871074498083"
   },
   {
    "channel": "Facebook",
@@ -982,7 +1010,8 @@
    "audio": "original synthesised music (tools/scripts/music.py)",
    "thumbnailOffset": 1000,
    "link_note": "No link this month (name the book)",
-   "n": 29
+   "n": 29,
+   "buffer_id": "6b2fcb8f9150bd720ab6422b"
   },
   {
    "channel": "Pinterest",
@@ -1022,7 +1051,8 @@
    "title": "Valentines Gifts for Him: A Question Book for Two",
    "alt_text": "Two hands across a candlelit dinner table with a question about what first attracted you.",
    "file_name": "p10-valentines-gifts-for-him-questions-for-two-photo.png",
-   "n": 30
+   "n": 30,
+   "buffer_id": "6b2fcbb49150bd720ab64bd6"
   },
   {
    "channel": "Pinterest",
@@ -1062,7 +1092,8 @@
    "title": "Questions to Ask Your Grandparents About Their Life",
    "alt_text": "Five questions to ask grandparents about family history and stories on a cream page.",
    "file_name": "p11-questions-to-ask-your-grandparents-about-their-life-page.png",
-   "n": 31
+   "n": 31,
+   "buffer_id": "6b2fcbb53b7750b7ea044f68"
   },
   {
    "channel": "Instagram",
@@ -1089,7 +1120,8 @@
    "audio": "none (Buffer cannot attach music: this Instagram channel is not connected through Facebook Login)",
    "link_note": "Link in bio",
    "attribution_tag_url": "https://www.amazon.com/300-Questions-Couples-Should-Ask/dp/B0CSF92QC9/?maas=maas_adg_089F2A3FC14CF52E2592D4194A69F516_afap_abs&ref_=aa_maas&tag=maas",
-   "n": 32
+   "n": 32,
+   "buffer_id": "6b2fcbb51190b2fe840ec04f"
   },
   {
    "channel": "Facebook",
@@ -1112,7 +1144,8 @@
    "audio": "original synthesised music (tools/scripts/music.py)",
    "thumbnailOffset": 1000,
    "link_note": "No link this month (name the book)",
-   "n": 33
+   "n": 33,
+   "buffer_id": "6b2fcbb66a8dfd2bf73efedb"
   },
   {
    "channel": "Instagram",
@@ -1139,7 +1172,8 @@
    "experiment": true,
    "experiment_tag": "EXP-MAZEOPEN-RACE",
    "experiment_note": "Maze opening variant RACE (the solution line moves from the first second). Compare average watch time and views with the STATIC mazes.",
-   "n": 34
+   "n": 34,
+   "buffer_id": "6b2fcbb6b240e18b87f7d814"
   },
   {
    "channel": "Facebook",
@@ -1165,7 +1199,8 @@
    "experiment": true,
    "experiment_tag": "EXP-MAZEOPEN-RACE",
    "experiment_note": "Maze opening variant RACE (the solution line moves from the first second). Compare average watch time and views with the STATIC mazes.",
-   "n": 35
+   "n": 35,
+   "buffer_id": "6b2fcbb7b240e18b87f7d852"
   },
   {
    "channel": "Pinterest",
@@ -1205,7 +1240,8 @@
    "title": "Trivia Questions for Friends: Start Your Trivia Night",
    "alt_text": "Seniors playing cards around a table, with a trivia question about the safety elevator.",
    "file_name": "p12-trivia-questions-for-friends-trivia-night-photo.png",
-   "n": 36
+   "n": 36,
+   "buffer_id": "6b2fcbb79150bd720ab64c08"
   },
   {
    "channel": "Pinterest",
@@ -1251,7 +1287,8 @@
    "experiment": true,
    "experiment_tag": "EXP-PIN-KEYWORD-CANDIDATE",
    "experiment_note": "Candidate keyword phrase from the keyword sheet. Compare impressions with validated and suggest keywords after 6-8 weeks.",
-   "n": 37
+   "n": 37,
+   "buffer_id": "6b2fcbb773b72b98a42517a9"
   },
   {
    "channel": "Instagram",
@@ -1278,7 +1315,8 @@
    "experiment": true,
    "experiment_tag": "EXP-MAZEOPEN-RACE",
    "experiment_note": "Maze opening variant RACE (the solution line moves from the first second). Compare average watch time and views with the STATIC mazes.",
-   "n": 38
+   "n": 38,
+   "buffer_id": "6b2fcbb873b72b98a42517aa"
   },
   {
    "channel": "Facebook",
@@ -1304,7 +1342,8 @@
    "experiment": true,
    "experiment_tag": "EXP-MAZEOPEN-RACE",
    "experiment_note": "Maze opening variant RACE (the solution line moves from the first second). Compare average watch time and views with the STATIC mazes.",
-   "n": 39
+   "n": 39,
+   "buffer_id": "6b2fcbb873b72b98a42517ab"
   },
   {
    "channel": "Pinterest",
@@ -1346,7 +1385,8 @@
    "experiment": true,
    "experiment_tag": "EXP-PIN-KEYWORD-CANDIDATE",
    "experiment_note": "Candidate keyword phrase from the keyword sheet. Compare impressions with validated and suggest keywords after 6-8 weeks.",
-   "n": 40
+   "n": 40,
+   "buffer_id": "6b2fcbb92b0a871074498be4"
   },
   {
    "channel": "Instagram",
@@ -1370,7 +1410,8 @@
    "thumbnailOffset": 1000,
    "link_note": "Link in bio",
    "attribution_tag_url": "https://www.amazon.com/300-Questions-Ask-Your-Parents/dp/B0CTGF2LFD/?maas=maas_adg_C831801A086276355134BECAE4DF5D71_afap_abs&ref_=aa_maas&tag=maas",
-   "n": 41
+   "n": 41,
+   "buffer_id": "6b2fcbb99150bd720ab64c23"
   },
   {
    "channel": "Facebook",
@@ -1393,7 +1434,8 @@
    "audio": "original synthesised music (tools/scripts/music.py)",
    "thumbnailOffset": 1000,
    "link_note": "No link this month (name the book)",
-   "n": 42
+   "n": 42,
+   "buffer_id": "6b2fcbbab240e18b87f7da7d"
   },
   {
    "channel": "Pinterest",
@@ -1433,7 +1475,8 @@
    "title": "Get to Know Yourself Journal Prompts: 5 Fun Questions",
    "alt_text": "Five get-to-know-yourself journal prompts about seasons, characters and music on a cream page.",
    "file_name": "p14-get-to-know-yourself-journal-prompts-page.png",
-   "n": 43
+   "n": 43,
+   "buffer_id": "6b2fcbba9150bd720ab64c26"
   }
  ]
 }
