@@ -40,7 +40,7 @@ def card(p):
     <dl class="facts">
       <div><dt>Book</dt><dd>{e(p['book'])}</dd></div>
       <div><dt>{'Board' if plat == 'Pinterest' else 'Where'}</dt><dd>{e(target)}</dd></div>
-      <div><dt>Tracking</dt><dd>{e(tag)}</dd></div>{pin_facts(p)}
+      <div><dt>Tracking</dt><dd>{e(tag)}{(' · <a href="' + e(p['destination_url']) + '" target="_blank" rel="noopener">open link</a>') if plat == 'Pinterest' and not p.get('attribution_tag_url') and p.get('destination_url') else ''}</dd></div>{pin_facts(p)}
     </dl>
   </div>
 </article>'''
@@ -153,7 +153,7 @@ footer p {{ margin: 0; }}
   {"".join(sections)}
   <footer>
     <p>{e(batch.get('footer_times', 'Times are planned in US Eastern and shown with Bucharest time. ' + batch.get('timezone_note', '')))}</p>
-    <p>Pinterest links carry Amazon Attribution tags and Instagram uses the bio links. Facebook posts carry no links unless a card shows one.</p>
+    <p>Pinterest links carry Amazon Attribution tags{' (except where a card says there is no tag yet)' if any(p['channel']=='Pinterest' and not p.get('attribution_tag_url') for p in posts) else ''} and Instagram uses the bio links. Facebook posts carry no links unless a card shows one.</p>
   </footer>
 </div>
 <script>

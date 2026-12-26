@@ -12,7 +12,7 @@
   },
   "measure": "share rate and average watch time, Instagram and Facebook"
  },
- "lede": "Times are US Eastern first, Bucharest second. Tap a thumbnail to open the full video or image. The three maze reels use mazes from the generator (tools/scripts/maze_gen.py): they are new, not from the book, so no caption says they are in it. Instagram carousels have no music because Buffer cannot attach it to this channel.",
+ "lede": "Times are US Eastern first, Bucharest second. Tap a thumbnail to open the full video or image. The three maze reels use mazes from the generator (tools/scripts/maze_gen.py): they are new, not from the book, so no caption says they are in it. Instagram carousels have no music because Buffer cannot attach it to this channel. New: 5 pins for Couple Game Night Book at 4:00 PM ET (Mon, Tue, Thu, Fri, Sun). That book has no Amazon tracking tag yet, so those pins use a plain link. Pin on Wed Dec 30 at noon uses a Canva stock photo.",
  "footer_times": "Times are planned in US Eastern and shown with Bucharest time (7 hours ahead this week). Last week's page is replaced by this one; its posts are kept in batches/2026-w52.json.",
  "insights": {
   "data_note": "Pulled from Buffer on Sat Dec 26: Lowe Books posts from Nov 28 on. Posts under 24 h old are left out of medians. Small samples, so these are hints. Buffer gives no follower count (Instagram or Facebook), skip rate or non-follower share, and no Amazon Attribution sales data was available.",
@@ -104,6 +104,45 @@
    "n": 1
   },
   {
+   "channel": "Pinterest",
+   "due_et": "2026-12-28T16:00:00-05:00",
+   "due_bucharest": "2026-12-28T23:00:00+02:00",
+   "day_label": "Mon Dec 28",
+   "time_et": "4:00 PM",
+   "time_bucharest": "Mon 23:00",
+   "book": "Couple Game Night Book",
+   "asin": "B0HX7JBQY6",
+   "attribution_campaign": "none yet",
+   "format": "Pin 1000×1500 · family A (hook) · new book",
+   "series": "Who Knows Who Better?",
+   "media_urls": [
+    "https://thelowebooks.github.io/lowebooks-media/2026-w53/pins/p15-couple-games-for-date-night-phone-name-question.png"
+   ],
+   "caption": "Couple games for date night: you write your guess, your partner answers, then you swap. Start with how they first saved your name in their phone. From Couple Game Night Book by Rann Lowe. Pin it for your next night in.",
+   "image_hash": "971501204f5cf6b6d70f3143e4166ff6f440e459cfdd1eac50992fba9f62cf18",
+   "thumb": "w53-p15-couple-games-for-date-night-phone-name-question.jpg",
+   "link_note": "Plain Amazon link, no tracking tag yet",
+   "destination_url": "https://www.amazon.com/dp/B0HX7JBQY6",
+   "board": "Date Night Ideas at Home",
+   "board_id": "1082552897870989971",
+   "primary_keyword": "couple games",
+   "keyword_status": "trends",
+   "secondary_keywords": [
+    "date night games",
+    "at home date night"
+   ],
+   "template_family": "A (hook)",
+   "photo_file": null,
+   "image_type": "rendered",
+   "season": "evergreen",
+   "mix": "evergreen",
+   "slot": "4:00 PM",
+   "title": "Couple Games for Date Night: Who Knows Who Better?",
+   "alt_text": "A date night game question about how your partner first saved your name in their phone.",
+   "file_name": "p15-couple-games-for-date-night-phone-name-question.png",
+   "n": 2
+  },
+  {
    "channel": "Instagram",
    "due_et": "2026-12-28T20:00:00-05:00",
    "due_bucharest": "2026-12-29T03:00:00+02:00",
@@ -128,7 +167,7 @@
    "experiment": true,
    "experiment_tag": "EXP-ONSCREEN-SEND",
    "experiment_note": "Prompt variant SEND (on-screen line asks the viewer to send it). Compare share rate and average watch time with the SCORE reels (Wed, Fri, Sat).",
-   "n": 2
+   "n": 3
   },
   {
    "channel": "Facebook",
@@ -154,7 +193,7 @@
    "experiment": true,
    "experiment_tag": "EXP-ONSCREEN-SEND",
    "experiment_note": "Prompt variant SEND (on-screen line asks the viewer to send it). Compare share rate and average watch time with the SCORE reels (Wed, Fri, Sat).",
-   "n": 3
+   "n": 4
   },
   {
    "channel": "Pinterest",
@@ -194,7 +233,7 @@
    "title": "Journal Prompts for Self Discovery to Start the New Year",
    "alt_text": "Person journaling in a cozy chair with a prompt about the values you hold most dear.",
    "file_name": "p02-journal-prompts-for-self-discovery-new-year-photo.png",
-   "n": 4
+   "n": 5
   },
   {
    "channel": "Pinterest",
@@ -237,7 +276,7 @@
    "thumbnailOffset": 1000,
    "audio": "original synthesised music (tools/scripts/music.py)",
    "same_file_as_reel": true,
-   "n": 5
+   "n": 6
   },
   {
    "channel": "Instagram",
@@ -261,7 +300,7 @@
    "thumbnailOffset": 1000,
    "link_note": "Link in bio",
    "attribution_tag_url": "https://www.amazon.com/300-Questions-Couples-Should-Ask/dp/B0CSF92QC9/?maas=maas_adg_089F2A3FC14CF52E2592D4194A69F516_afap_abs&ref_=aa_maas&tag=maas",
-   "n": 6
+   "n": 7
   },
   {
    "channel": "Facebook",
@@ -284,7 +323,46 @@
    "audio": "original synthesised music (tools/scripts/music.py)",
    "thumbnailOffset": 1000,
    "link_note": "No link this month (name the book)",
-   "n": 7
+   "n": 8
+  },
+  {
+   "channel": "Pinterest",
+   "due_et": "2026-12-29T16:00:00-05:00",
+   "due_bucharest": "2026-12-29T23:00:00+02:00",
+   "day_label": "Tue Dec 29",
+   "time_et": "4:00 PM",
+   "time_bucharest": "Tue 23:00",
+   "book": "Couple Game Night Book",
+   "asin": "B0HX7JBQY6",
+   "attribution_campaign": "none yet",
+   "format": "Pin 1000×1500 · family B (list) · new book",
+   "series": "Who Knows Who Better?",
+   "media_urls": [
+    "https://thelowebooks.github.io/lowebooks-media/2026-w53/pins/p16-conversation-starters-for-couples-finish-my-sentence.png"
+   ],
+   "caption": "Conversation starters for couples that feel like a game: finish five sentences the way your partner would, then compare. From Couple Game Night Book by Rann Lowe. Pin it for your next date night at home.",
+   "image_hash": "89bffade281f7f8ee42761d62764163473662603b727d3289ae424f0ca7c0951",
+   "thumb": "w53-p16-conversation-starters-for-couples-finish-my-sentence.jpg",
+   "link_note": "Book page on thelowebooks.com, no tracking tag yet",
+   "destination_url": "https://thelowebooks.com/books/couple-game-night-book/",
+   "board": "Questions for Couples",
+   "board_id": "1082552897870986553",
+   "primary_keyword": "conversation starters for couples",
+   "keyword_status": "suggest",
+   "secondary_keywords": [
+    "finish my sentence",
+    "questions for couples"
+   ],
+   "template_family": "B (list)",
+   "photo_file": null,
+   "image_type": "rendered",
+   "season": "evergreen",
+   "mix": "evergreen",
+   "slot": "4:00 PM",
+   "title": "Conversation Starters for Couples: Finish My Sentence",
+   "alt_text": "Five finish-my-sentence prompts for couples on a raspberry and cream pin.",
+   "file_name": "p16-conversation-starters-for-couples-finish-my-sentence.png",
+   "n": 9
   },
   {
    "channel": "Instagram",
@@ -311,7 +389,7 @@
    "experiment": true,
    "experiment_tag": "EXP-ONSCREEN-SEND",
    "experiment_note": "Prompt variant SEND (on-screen line asks the viewer to send it). Compare share rate and average watch time with the SCORE reels (Wed, Fri, Sat).",
-   "n": 8
+   "n": 10
   },
   {
    "channel": "Facebook",
@@ -337,7 +415,7 @@
    "experiment": true,
    "experiment_tag": "EXP-ONSCREEN-SEND",
    "experiment_note": "Prompt variant SEND (on-screen line asks the viewer to send it). Compare share rate and average watch time with the SCORE reels (Wed, Fri, Sat).",
-   "n": 9
+   "n": 11
   },
   {
    "channel": "Pinterest",
@@ -377,7 +455,7 @@
    "title": "Date Night Ideas at Home: 5 Fun Questions for Two",
    "alt_text": "List of five fun questions for couples on a date night pin.",
    "file_name": "p04-date-night-ideas-at-home-couples-questions-list.png",
-   "n": 10
+   "n": 12
   },
   {
    "channel": "Pinterest",
@@ -389,14 +467,14 @@
    "book": "300 Questions to Ask Your Parents",
    "asin": "B0CTGF2LFD",
    "attribution_campaign": "LB-Parents",
-   "format": "Pin 1000×1500 · family A (page)",
+   "format": "Pin 1000×1500 · family E · Canva photo",
    "series": "Ask Your Parents",
    "media_urls": [
-    "https://thelowebooks.github.io/lowebooks-media/2026-w53/pins/p05-questions-to-ask-your-parents-about-life-page.png"
+    "https://thelowebooks.github.io/lowebooks-media/2026-w53/pins/p05-questions-to-ask-your-parents-about-life-coffee-photo.png"
    ],
-   "caption": "Questions to ask your parents about life: resilience, big changes and the lessons that stuck. Five of the 300 conversation starters in 300 Questions to Ask Your Parents by Rann Lowe. Pin it for your next family dinner or phone call.",
-   "image_hash": "fe052aa3da43704d972b5e387de46b281fe7b9171c1d7bf9c9de7e27b3c75261",
-   "thumb": "w53-p05-questions-to-ask-your-parents-about-life-page.jpg",
+   "caption": "Questions to ask your parents about life can start over coffee: how have their goals and aspirations changed? From 300 Questions to Ask Your Parents by Rann Lowe. Pin it for your next visit or phone call.",
+   "image_hash": "ad08c7e724a2a0ac69e6d9255e1416e0d0d56927cb8cbc00db7ae62a477a835e",
+   "thumb": "w53-p05-questions-to-ask-your-parents-about-life-coffee-photo.jpg",
    "link_note": "Amazon Attribution link",
    "destination_url": "https://www.amazon.com/300-Questions-Ask-Your-Parents/dp/B0CTGF2LFD/?maas=maas_adg_CD63DE94F58107175280CD5DC14F7830_afap_abs&ref_=aa_maas&tag=maas",
    "attribution_tag_url": "https://www.amazon.com/300-Questions-Ask-Your-Parents/dp/B0CTGF2LFD/?maas=maas_adg_CD63DE94F58107175280CD5DC14F7830_afap_abs&ref_=aa_maas&tag=maas",
@@ -408,16 +486,18 @@
     "life lessons",
     "conversation starters for family"
    ],
-   "template_family": "A (page)",
-   "photo_file": null,
+   "template_family": "E (photo)",
+   "photo_file": "Canva stock photo (design DAHe0CTGjNU)",
    "image_type": "rendered",
    "season": "evergreen",
    "mix": "evergreen",
    "slot": "12:00 PM",
-   "title": "Questions to Ask Your Parents About Life and Resilience",
-   "alt_text": "Five questions to ask parents about life lessons, resilience and change, on a cream page.",
-   "file_name": "p05-questions-to-ask-your-parents-about-life-page.png",
-   "n": 11
+   "title": "Questions to Ask Your Parents About Life, Over Coffee",
+   "alt_text": "Grown daughter and older mother laughing over coffee, with a question about how life goals have changed.",
+   "file_name": "p05-questions-to-ask-your-parents-about-life-coffee-photo.png",
+   "tool": "canva",
+   "canva_design_id": "DAHe0CTGjNU",
+   "n": 13
   },
   {
    "channel": "Instagram",
@@ -444,7 +524,7 @@
    "audio": "none (Buffer cannot attach music: this Instagram channel is not connected through Facebook Login)",
    "link_note": "Link in bio",
    "attribution_tag_url": "https://www.amazon.com/300-Questions-About-Me-Yourself/dp/B0CFZGWJYT/?maas=maas_adg_F86D9784DE1215CA0EA93FBCF337B70A_afap_abs&ref_=aa_maas&tag=maas",
-   "n": 12
+   "n": 14
   },
   {
    "channel": "Facebook",
@@ -467,7 +547,7 @@
    "audio": "original synthesised music (tools/scripts/music.py)",
    "thumbnailOffset": 1000,
    "link_note": "No link this month (name the book)",
-   "n": 13
+   "n": 15
   },
   {
    "channel": "Instagram",
@@ -494,7 +574,7 @@
    "experiment": true,
    "experiment_tag": "EXP-ONSCREEN-SCORE",
    "experiment_note": "Prompt variant SCORE (on-screen line asks for the viewer's score). Compare share rate and average watch time with the SEND reels (Mon, Tue, Thu, Sun).",
-   "n": 14
+   "n": 16
   },
   {
    "channel": "Facebook",
@@ -520,7 +600,7 @@
    "experiment": true,
    "experiment_tag": "EXP-ONSCREEN-SCORE",
    "experiment_note": "Prompt variant SCORE (on-screen line asks for the viewer's score). Compare share rate and average watch time with the SEND reels (Mon, Tue, Thu, Sun).",
-   "n": 15
+   "n": 17
   },
   {
    "channel": "Pinterest",
@@ -560,7 +640,7 @@
    "title": "Trivia Questions and Answers for Adults: Trivia Night Ready",
    "alt_text": "Trivia night pin: 300 multiple choice questions, fun facts for every round, no batteries and no apps.",
    "file_name": "p06-trivia-questions-and-answers-for-adults-trivia-night-gift.png",
-   "n": 16
+   "n": 18
   },
   {
    "channel": "Pinterest",
@@ -603,7 +683,46 @@
    "experiment": true,
    "experiment_tag": "EXP-PIN-KEYWORD-CANDIDATE",
    "experiment_note": "Candidate keyword phrase from the keyword sheet. Compare impressions with validated and suggest keywords after 6-8 weeks.",
-   "n": 17
+   "n": 19
+  },
+  {
+   "channel": "Pinterest",
+   "due_et": "2026-12-31T16:00:00-05:00",
+   "due_bucharest": "2026-12-31T23:00:00+02:00",
+   "day_label": "Thu Dec 31",
+   "time_et": "4:00 PM",
+   "time_bucharest": "Thu 23:00",
+   "book": "Couple Game Night Book",
+   "asin": "B0HX7JBQY6",
+   "attribution_campaign": "none yet",
+   "format": "Pin 1000×1500 · family C (gift) · new book",
+   "series": "Who Knows Who Better?",
+   "media_urls": [
+    "https://thelowebooks.github.io/lowebooks-media/2026-w53/pins/p17-valentines-gifts-for-boyfriend-ideas-couple-game-book.png"
+   ],
+   "caption": "Valentines gifts for boyfriend ideas you can both enjoy: a couple game book with 15 scored rounds, 5 break rounds and 18 love coupons. Couple Game Night Book by Rann Lowe. Pin it early for February 14.",
+   "image_hash": "82c3fdfef2b6822d5f1a283590b0e12361f3642161d2acc78d94ae137d37da07",
+   "thumb": "w53-p17-valentines-gifts-for-boyfriend-ideas-couple-game-book.jpg",
+   "link_note": "Plain Amazon link, no tracking tag yet",
+   "destination_url": "https://www.amazon.com/dp/B0HX7JBQY6",
+   "board": "Gifts for Couples",
+   "board_id": "1082552897868616600",
+   "primary_keyword": "valentines gifts for boyfriend ideas",
+   "keyword_status": "suggest",
+   "secondary_keywords": [
+    "couple game book",
+    "valentines day gift ideas"
+   ],
+   "template_family": "C (gift)",
+   "photo_file": null,
+   "image_type": "rendered",
+   "season": "valentines",
+   "mix": "seasonal",
+   "slot": "4:00 PM",
+   "title": "Valentines Gifts for Boyfriend Ideas: A Game for Two",
+   "alt_text": "Valentine's gift pin listing the rounds and love coupons in a couple game book.",
+   "file_name": "p17-valentines-gifts-for-boyfriend-ideas-couple-game-book.png",
+   "n": 20
   },
   {
    "channel": "Instagram",
@@ -630,7 +749,7 @@
    "experiment": true,
    "experiment_tag": "EXP-ONSCREEN-SEND",
    "experiment_note": "Prompt variant SEND (on-screen line asks the viewer to send it). Compare share rate and average watch time with the SCORE reels (Wed, Fri, Sat).",
-   "n": 18
+   "n": 21
   },
   {
    "channel": "Facebook",
@@ -656,7 +775,7 @@
    "experiment": true,
    "experiment_tag": "EXP-ONSCREEN-SEND",
    "experiment_note": "Prompt variant SEND (on-screen line asks the viewer to send it). Compare share rate and average watch time with the SCORE reels (Wed, Fri, Sat).",
-   "n": 19
+   "n": 22
   },
   {
    "channel": "Pinterest",
@@ -696,7 +815,7 @@
    "title": "Questions to Ask Yourself at New Year: 5 Deep Prompts",
    "alt_text": "List of five deep questions to ask yourself at New Year on a pin.",
    "file_name": "p08-questions-to-ask-yourself-new-year-list.png",
-   "n": 20
+   "n": 23
   },
   {
    "channel": "Pinterest",
@@ -736,7 +855,7 @@
    "title": "Music Trivia for Seniors With Answers: 5 Classic Hits",
    "alt_text": "List of five classic music trivia questions with the answers in the description.",
    "file_name": "p09-music-trivia-for-seniors-with-answers-list.png",
-   "n": 21
+   "n": 24
   },
   {
    "channel": "Instagram",
@@ -760,7 +879,7 @@
    "thumbnailOffset": 1000,
    "link_note": "Link in bio",
    "attribution_tag_url": "https://www.amazon.com/300-Questions-About-Me-Yourself/dp/B0CFZGWJYT/?maas=maas_adg_F86D9784DE1215CA0EA93FBCF337B70A_afap_abs&ref_=aa_maas&tag=maas",
-   "n": 22
+   "n": 25
   },
   {
    "channel": "Facebook",
@@ -783,7 +902,46 @@
    "audio": "original synthesised music (tools/scripts/music.py)",
    "thumbnailOffset": 1000,
    "link_note": "No link this month (name the book)",
-   "n": 23
+   "n": 26
+  },
+  {
+   "channel": "Pinterest",
+   "due_et": "2027-01-01T16:00:00-05:00",
+   "due_bucharest": "2027-01-01T23:00:00+02:00",
+   "day_label": "Fri Jan 1",
+   "time_et": "4:00 PM",
+   "time_bucharest": "Fri 23:00",
+   "book": "Couple Game Night Book",
+   "asin": "B0HX7JBQY6",
+   "attribution_campaign": "none yet",
+   "format": "Pin 1000×1500 · family B (list) · new book",
+   "series": "Who Knows Who Better?",
+   "media_urls": [
+    "https://thelowebooks.github.io/lowebooks-media/2026-w53/pins/p18-date-night-questions-for-married-couples-daily-life.png"
+   ],
+   "caption": "Date night questions for married couples: guess the takeout order, the morning habit and the side of the bed, then let your partner answer. From Couple Game Night Book by Rann Lowe. Pin it for your next date night.",
+   "image_hash": "ba2e12e35b2481472ddba1fed99f3ecdf460ecf822014d076d8a6d39e0f92fc9",
+   "thumb": "w53-p18-date-night-questions-for-married-couples-daily-life.jpg",
+   "link_note": "Book page on thelowebooks.com, no tracking tag yet",
+   "destination_url": "https://thelowebooks.com/books/couple-game-night-book/",
+   "board": "Questions for Couples",
+   "board_id": "1082552897870986553",
+   "primary_keyword": "date night questions for married couples",
+   "keyword_status": "suggest",
+   "secondary_keywords": [
+    "married couple questions",
+    "date night at home"
+   ],
+   "template_family": "B (list)",
+   "photo_file": null,
+   "image_type": "rendered",
+   "season": "evergreen",
+   "mix": "evergreen",
+   "slot": "4:00 PM",
+   "title": "Date Night Questions for Married Couples: 5 to Guess",
+   "alt_text": "Five daily-life guessing questions for married couples on a date night pin.",
+   "file_name": "p18-date-night-questions-for-married-couples-daily-life.png",
+   "n": 27
   },
   {
    "channel": "Instagram",
@@ -810,7 +968,7 @@
    "experiment": true,
    "experiment_tag": "EXP-ONSCREEN-SCORE",
    "experiment_note": "Prompt variant SCORE (on-screen line asks for the viewer's score). Compare share rate and average watch time with the SEND reels (Mon, Tue, Thu, Sun).",
-   "n": 24
+   "n": 28
   },
   {
    "channel": "Facebook",
@@ -836,7 +994,7 @@
    "experiment": true,
    "experiment_tag": "EXP-ONSCREEN-SCORE",
    "experiment_note": "Prompt variant SCORE (on-screen line asks for the viewer's score). Compare share rate and average watch time with the SEND reels (Mon, Tue, Thu, Sun).",
-   "n": 25
+   "n": 29
   },
   {
    "channel": "Pinterest",
@@ -876,7 +1034,7 @@
    "title": "Valentines Gifts for Him: A Question Book for Two",
    "alt_text": "Two hands across a candlelit dinner table with a question about what first attracted you.",
    "file_name": "p10-valentines-gifts-for-him-questions-for-two-photo.png",
-   "n": 26
+   "n": 30
   },
   {
    "channel": "Pinterest",
@@ -916,7 +1074,7 @@
    "title": "Questions to Ask Your Grandparents About Their Life",
    "alt_text": "Five questions to ask grandparents about family history and stories on a cream page.",
    "file_name": "p11-questions-to-ask-your-grandparents-about-their-life-page.png",
-   "n": 27
+   "n": 31
   },
   {
    "channel": "Instagram",
@@ -940,7 +1098,7 @@
    "thumbnailOffset": 1000,
    "link_note": "Link in bio",
    "attribution_tag_url": "https://www.amazon.com/300-Questions-Ask-Your-Parents/dp/B0CTGF2LFD/?maas=maas_adg_C831801A086276355134BECAE4DF5D71_afap_abs&ref_=aa_maas&tag=maas",
-   "n": 28
+   "n": 32
   },
   {
    "channel": "Facebook",
@@ -963,7 +1121,7 @@
    "audio": "original synthesised music (tools/scripts/music.py)",
    "thumbnailOffset": 1000,
    "link_note": "No link this month (name the book)",
-   "n": 29
+   "n": 33
   },
   {
    "channel": "Instagram",
@@ -990,7 +1148,7 @@
    "audio": "none (Buffer cannot attach music: this Instagram channel is not connected through Facebook Login)",
    "link_note": "Link in bio",
    "attribution_tag_url": "https://www.amazon.com/300-Questions-Couples-Should-Ask/dp/B0CSF92QC9/?maas=maas_adg_089F2A3FC14CF52E2592D4194A69F516_afap_abs&ref_=aa_maas&tag=maas",
-   "n": 30
+   "n": 34
   },
   {
    "channel": "Facebook",
@@ -1013,7 +1171,7 @@
    "audio": "original synthesised music (tools/scripts/music.py)",
    "thumbnailOffset": 1000,
    "link_note": "No link this month (name the book)",
-   "n": 31
+   "n": 35
   },
   {
    "channel": "Instagram",
@@ -1040,7 +1198,7 @@
    "experiment": true,
    "experiment_tag": "EXP-ONSCREEN-SCORE",
    "experiment_note": "Prompt variant SCORE (on-screen line asks for the viewer's score). Compare share rate and average watch time with the SEND reels (Mon, Tue, Thu, Sun).",
-   "n": 32
+   "n": 36
   },
   {
    "channel": "Facebook",
@@ -1066,7 +1224,7 @@
    "experiment": true,
    "experiment_tag": "EXP-ONSCREEN-SCORE",
    "experiment_note": "Prompt variant SCORE (on-screen line asks for the viewer's score). Compare share rate and average watch time with the SEND reels (Mon, Tue, Thu, Sun).",
-   "n": 33
+   "n": 37
   },
   {
    "channel": "Pinterest",
@@ -1106,7 +1264,7 @@
    "title": "Trivia Questions for Friends: Start Your Trivia Night",
    "alt_text": "Seniors playing cards around a table, with a trivia question about the safety elevator.",
    "file_name": "p12-trivia-questions-for-friends-trivia-night-photo.png",
-   "n": 34
+   "n": 38
   },
   {
    "channel": "Pinterest",
@@ -1152,7 +1310,49 @@
    "experiment": true,
    "experiment_tag": "EXP-PIN-KEYWORD-CANDIDATE",
    "experiment_note": "Candidate keyword phrase from the keyword sheet. Compare impressions with validated and suggest keywords after 6-8 weeks.",
-   "n": 35
+   "n": 39
+  },
+  {
+   "channel": "Pinterest",
+   "due_et": "2027-01-03T16:00:00-05:00",
+   "due_bucharest": "2027-01-03T23:00:00+02:00",
+   "day_label": "Sun Jan 3",
+   "time_et": "4:00 PM",
+   "time_bucharest": "Sun 23:00",
+   "book": "Couple Game Night Book",
+   "asin": "B0HX7JBQY6",
+   "attribution_campaign": "none yet",
+   "format": "Pin 1000×1500 · family B (list) · new book",
+   "series": "Who Knows Who Better?",
+   "media_urls": [
+    "https://thelowebooks.github.io/lowebooks-media/2026-w53/pins/p19-couple-game-night-whos-more-likely-to.png"
+   ],
+   "caption": "Couple game night idea: read each one, count to three and point. Who falls asleep first on movie night? Who forgets where the car is parked? From Couple Game Night Book by Rann Lowe. Pin it for your next night in.",
+   "image_hash": "8e04fbf0a0e37ce9b51ede9b3694ba1a17f7b3851443335ae2ac504bc3ed7f29",
+   "thumb": "w53-p19-couple-game-night-whos-more-likely-to.jpg",
+   "link_note": "Plain Amazon link, no tracking tag yet",
+   "destination_url": "https://www.amazon.com/dp/B0HX7JBQY6",
+   "board": "Date Night Ideas at Home",
+   "board_id": "1082552897870989971",
+   "primary_keyword": "couple game night",
+   "keyword_status": "candidate",
+   "secondary_keywords": [
+    "who's more likely to",
+    "couple games"
+   ],
+   "template_family": "B (list)",
+   "photo_file": null,
+   "image_type": "rendered",
+   "season": "evergreen",
+   "mix": "experiment",
+   "slot": "4:00 PM",
+   "title": "Couple Game Night: Who's More Likely To?",
+   "alt_text": "Five who's-more-likely-to questions for a couple game night.",
+   "file_name": "p19-couple-game-night-whos-more-likely-to.png",
+   "experiment": true,
+   "experiment_tag": "EXP-PIN-KEYWORD-CANDIDATE",
+   "experiment_note": "Candidate keyword phrase from the keyword sheet. Compare impressions with validated and suggest keywords after 6-8 weeks.",
+   "n": 40
   },
   {
    "channel": "Instagram",
@@ -1179,7 +1379,7 @@
    "experiment": true,
    "experiment_tag": "EXP-ONSCREEN-SEND",
    "experiment_note": "Prompt variant SEND (on-screen line asks the viewer to send it). Compare share rate and average watch time with the SCORE reels (Wed, Fri, Sat).",
-   "n": 36
+   "n": 41
   },
   {
    "channel": "Facebook",
@@ -1205,7 +1405,7 @@
    "experiment": true,
    "experiment_tag": "EXP-ONSCREEN-SEND",
    "experiment_note": "Prompt variant SEND (on-screen line asks the viewer to send it). Compare share rate and average watch time with the SCORE reels (Wed, Fri, Sat).",
-   "n": 37
+   "n": 42
   },
   {
    "channel": "Pinterest",
@@ -1245,7 +1445,7 @@
    "title": "Get to Know Yourself Journal Prompts: 5 Fun Questions",
    "alt_text": "Five get-to-know-yourself journal prompts about seasons, characters and music on a cream page.",
    "file_name": "p14-get-to-know-yourself-journal-prompts-page.png",
-   "n": 38
+   "n": 43
   }
  ]
 }
