@@ -5,20 +5,20 @@
  "status": "Waiting for your approval",
  "facebookLinksThisMonth": 0,
  "experiment": {
-  "variable": "ONSCREEN",
+  "variable": "MAZEOPEN",
   "variants": {
-   "EXP-ONSCREEN-SEND": "on-screen prompt asks to send it (Mon, Tue, Thu, Sun main reels)",
-   "EXP-ONSCREEN-SCORE": "on-screen prompt asks for the viewer's score (Wed, Fri, Sat main reels)"
+   "EXP-MAZEOPEN-RACE": "solution line moves from the first second (Mon, Sat evening, Sun 1 PM)",
+   "EXP-MAZEOPEN-STATIC": "still maze with countdown (Wed evening, Thu 1 PM)"
   },
-  "measure": "share rate and average watch time, Instagram and Facebook"
+  "measure": "average watch time and views, Instagram and Facebook"
  },
- "lede": "Times are US Eastern first, Bucharest second. Tap a thumbnail to open the full video or image. The three maze reels use mazes from the generator (tools/scripts/maze_gen.py): they are new, not from the book, so no caption says they are in it. Instagram carousels have no music because Buffer cannot attach it to this channel. New: 5 pins for Couple Game Night Book at 4:00 PM ET (Mon, Tue, Thu, Fri, Sun). That book has no Amazon tracking tag yet, so those pins use a plain link. Pin on Wed Dec 30 at noon uses a Canva stock photo.",
+ "lede": "Times are US Eastern first, Bucharest second. Tap a thumbnail to open the full video or image. The five maze reels use mazes from the generator (tools/scripts/maze_gen.py): they are new, not from the book, so no caption says they are in it. Instagram carousels have no music because Buffer cannot attach it to this channel. New: 5 pins for Couple Game Night Book at 4:00 PM ET (Mon, Tue, Thu, Fri, Sun). That book has no Amazon tracking tag yet, so those pins use a plain link. Pin on Wed Dec 30 at noon uses a Canva stock photo.",
  "footer_times": "Times are planned in US Eastern and shown with Bucharest time (7 hours ahead this week). Last week's page is replaced by this one; its posts are kept in batches/2026-w52.json.",
  "insights": {
-  "data_note": "Pulled from Buffer on Sat Dec 26: Lowe Books posts from Nov 28 on. Posts under 24 h old are left out of medians. Small samples, so these are hints. Buffer gives no follower count (Instagram or Facebook), skip rate or non-follower share, and no Amazon Attribution sales data was available.",
+  "data_note": "Pulled from Buffer on Sat Dec 26: Lowe Books posts from Nov 28 on. Posts under 24 h old are left out of medians. Small samples, so these are hints. Buffer gives no follower count (Instagram or Facebook), skip rate or non-follower share, and no Amazon Attribution sales data was available. Added later on Dec 26 from Rares's exports: Meta Business Suite (Nov 26 - Dec 25) and a Pinterest analytics CSV (Dec 1-26).",
   "adjustments": [
-   "TEST: on-screen prompt line, EXP-ONSCREEN-SEND ('Send this to ...') on Mon, Tue, Thu and Sun vs EXP-ONSCREEN-SCORE ('Did you beat the clock?' or 'What's your score?') on Wed, Fri and Sat, on Instagram and Facebook.",
-   "MORE mazes: Maze of the Day is the best Instagram series (median 202 views, 5.3 s average watch, 8 shares), so 3 maze reels again. All 24 book mazes were used, so these come from the generator and no caption says they are in the book.",
+   "MORE mazes: 5 maze reels instead of 3. Instagram maze reels have a median of 202 views against 46 for other reels, and the biggest Facebook post was a maze (4,341 impressions). The About Me and Parents question reels made way.",
+   "TEST: maze opening. RACE (the red solution line moves from the first second) against STATIC (still maze with countdown). Reason: on Facebook only about 14% of views reach 3 seconds. This replaces the on-screen prompt test, which could not be read with almost no shares.",
    "CHANGED Ask Your Parents: median 15 views and 1.8 s watch over 5 posts, 3 weeks under the median. The Sunday reel is now a single question with 'Ask grandma this one', and the question reel adds a second Parents post. If it stays below the median it is dropped.",
    "KEPT: Quick Trivia (113 views) and Memory Lane quizzes (Facebook median 229 impressions). Memory Lane Instagram median is 40 views, so only one Memory Lane reel this week.",
    "CAROUSELS: Instagram carousels and single images show 0 views in Buffer, so each carousel also goes to Facebook as an 11 s slideshow reel. Only 2 carousels this week. Buffer cannot attach music to the Instagram channel (not connected through Facebook Login).",
@@ -27,7 +27,7 @@
    "Last week's tests: HOOK (statement vs question, w51) is inconclusive because the statement group had more mazes. QCOUNT (1 question vs several, w52) is too young to read."
   ],
   "instagram": {
-   "summary": "Dec 19-26: 13 posts, 867 views, reach 763, 0 shares, 0 follows, average watch 3.4 s. Dec 12-19: 11 posts, 2,410 views, 1 share, 1 save, 0 follows, 3.5 s. Follower count is not available from Buffer.",
+   "summary": "Dec 19-26: 13 posts, 867 views, reach 763, 0 shares, 0 follows, average watch 3.4 s. Dec 12-19: 11 posts, 2,410 views, 1 share, 1 save, 0 follows, 3.5 s. Follower count is not available from Buffer. Followers: 3.",
    "best": [
     "Maze of the Day Reels: median 202 views, 5.3 s average watch, 8 shares in total. Short, visual and rewatchable.",
     "Quick Trivia Reels: median 113 views."
@@ -39,7 +39,7 @@
    "errors": "No errored Instagram posts."
   },
   "facebook": {
-   "summary": "Dec 19-26: 13 posts, 2,719 impressions, reach 2,534, 0 shares, 0 clicks. Dec 12-19: 11 posts, 1,735 impressions, 0 shares, 2 clicks. Follower count is not available from Buffer.",
+   "summary": "Dec 19-26: 13 posts, 2,719 impressions, reach 2,534, 0 shares, 0 clicks. Dec 12-19: 11 posts, 1,735 impressions, 0 shares, 2 clicks. Follower count is not available from Buffer. Meta, Nov 26 - Dec 25: 12,846 views (+188%), 1,806 3-second views (14%), 7h34m watch time (about 2 s per view), 100% non-followers, 98% from reels. Followers: 0.",
    "best": [
     "Memory Lane Reels: median 229 impressions.",
     "Quick Trivia Reels: median 222 impressions."
@@ -51,7 +51,7 @@
    "errors": "No errored Facebook posts."
   },
   "pinterest": {
-   "summary": "Dec 19-26: 14 pins, 8 impressions, 0 saves, 0 outbound clicks. Dec 12-19: 15 pins, 29 impressions, 0 saves, 0 clicks. Of 53+ pins at least 24 h old: median 3 impressions and 3 outbound clicks in total. Pins are judged over 2-3 weeks, so this is too young to judge.",
+   "summary": "Pinterest export, Dec 1-26: about 1,370 impressions (Buffer shows far fewer), 3 outbound clicks and 2 saves on the listed boards. Activities for Seniors gets the most impressions (404). Daily average was 61 on Dec 1-13 and 49 on Dec 14-24. Too small to change keywords or formats.",
    "best": [
     "Static and video pins are level on the median (3 impressions each)."
    ],
@@ -152,21 +152,21 @@
    "book": "Easy Maze Puzzle Book for Seniors",
    "asin": "B0CP3FKPDW",
    "attribution_campaign": "LB-Mazes",
-   "format": "Reel 15s · Maze of the Day, circle (beat the clock)",
+   "format": "Reel 15s · Maze of the Day, circle (race the line)",
    "series": "Maze of the Day",
    "media_urls": [
-    "https://thelowebooks.github.io/lowebooks-media/2026-w53/mon-maze-circle.mp4"
+    "https://thelowebooks.github.io/lowebooks-media/2026-w53/mon-maze-circle-race.mp4"
    ],
-   "caption": "Large print maze for seniors: can you beat the clock? ⏱️\n\nTrace a path from the start to the finish before the timer runs out. The solution plays at the end.\n\nSend this to whoever loves a maze.\n\nFollow @thelowebooks for a new quiz, question or puzzle every day.\n\nLink in bio.\n\n#largeprintmazes #mazepuzzle #puzzlesforseniors #brainteasers",
-   "image_hash": "d2d7f426950a38692743ed93ed28d6c96eb82503cdd0201354c1f63154590434",
-   "thumb": "w53-mon-maze-circle.jpg",
+   "caption": "Large print maze for seniors: can you beat the red line? ⏱️\n\nTrace your own path from the green dot. The red line is solving it too, so stay ahead of it.\n\nSend this to whoever loves a maze.\n\nFollow @thelowebooks for a new quiz, question or puzzle every day.\n\nLink in bio.\n\n#largeprintmazes #mazepuzzle #puzzlesforseniors #brainteasers",
+   "image_hash": "b2da3580cdb1905b4d70a80534b593614e778ce89225357835b1048e2dbcfd7e",
+   "thumb": "w53-mon-maze-circle-race.jpg",
    "audio": "original synthesised music (tools/scripts/music.py)",
    "thumbnailOffset": 1000,
    "link_note": "Link in bio",
    "attribution_tag_url": "https://www.amazon.com/Easy-Maze-Puzzle-Book-Seniors/dp/B0CP3FKPDW/?maas=maas_adg_25F011A818A85AAD95FE1355876C3342_afap_abs&ref_=aa_maas&tag=maas",
    "experiment": true,
-   "experiment_tag": "EXP-ONSCREEN-SEND",
-   "experiment_note": "Prompt variant SEND (on-screen line asks the viewer to send it). Compare share rate and average watch time with the SCORE reels (Wed, Fri, Sat).",
+   "experiment_tag": "EXP-MAZEOPEN-RACE",
+   "experiment_note": "Maze opening variant RACE (the solution line moves from the first second). Compare average watch time and views with the STATIC mazes.",
    "n": 3
   },
   {
@@ -179,20 +179,20 @@
    "book": "Easy Maze Puzzle Book for Seniors",
    "asin": "B0CP3FKPDW",
    "attribution_campaign": "LB-Mazes",
-   "format": "Reel 15s · Maze of the Day, circle (beat the clock)",
+   "format": "Reel 15s · Maze of the Day, circle (race the line)",
    "series": "Maze of the Day",
    "media_urls": [
-    "https://thelowebooks.github.io/lowebooks-media/2026-w53/mon-maze-circle.mp4"
+    "https://thelowebooks.github.io/lowebooks-media/2026-w53/mon-maze-circle-race.mp4"
    ],
-   "caption": "A large print maze to start the week 🧩 Trace a path from the start to the finish before the timer runs out, then watch the solution.\n\nFind it on Amazon: search Rann Lowe Easy Maze Puzzle Book for Seniors.\n\n#largeprintmazes #mazepuzzle #puzzlesforseniors",
-   "image_hash": "d2d7f426950a38692743ed93ed28d6c96eb82503cdd0201354c1f63154590434",
-   "thumb": "w53-mon-maze-circle.jpg",
+   "caption": "Can you finish before the red line does? 🧩 Start at the green dot and trace your own path to the red dot.\n\nFind it on Amazon: search Rann Lowe Easy Maze Puzzle Book for Seniors.\n\n#largeprintmazes #mazepuzzle #puzzlesforseniors",
+   "image_hash": "b2da3580cdb1905b4d70a80534b593614e778ce89225357835b1048e2dbcfd7e",
+   "thumb": "w53-mon-maze-circle-race.jpg",
    "audio": "original synthesised music (tools/scripts/music.py)",
    "thumbnailOffset": 1000,
    "link_note": "No link this month (name the book)",
    "experiment": true,
-   "experiment_tag": "EXP-ONSCREEN-SEND",
-   "experiment_note": "Prompt variant SEND (on-screen line asks the viewer to send it). Compare share rate and average watch time with the SCORE reels (Wed, Fri, Sat).",
+   "experiment_tag": "EXP-MAZEOPEN-RACE",
+   "experiment_note": "Maze opening variant RACE (the solution line moves from the first second). Compare average watch time and views with the STATIC mazes.",
    "n": 4
   },
   {
@@ -386,9 +386,6 @@
    "thumbnailOffset": 1000,
    "link_note": "Link in bio",
    "attribution_tag_url": "https://www.amazon.com/Memory-Lane-Trivia-Book-Seniors/dp/B0CFCPF76B?maas=maas_adg_1903A0FC8E42DDFB297B7DCF078E2442_afap_abs&ref_=aa_maas&tag=maas",
-   "experiment": true,
-   "experiment_tag": "EXP-ONSCREEN-SEND",
-   "experiment_note": "Prompt variant SEND (on-screen line asks the viewer to send it). Compare share rate and average watch time with the SCORE reels (Wed, Fri, Sat).",
    "n": 10
   },
   {
@@ -412,9 +409,6 @@
    "audio": "original synthesised music (tools/scripts/music.py)",
    "thumbnailOffset": 1000,
    "link_note": "No link this month (name the book)",
-   "experiment": true,
-   "experiment_tag": "EXP-ONSCREEN-SEND",
-   "experiment_note": "Prompt variant SEND (on-screen line asks the viewer to send it). Compare share rate and average watch time with the SCORE reels (Wed, Fri, Sat).",
    "n": 11
   },
   {
@@ -572,8 +566,8 @@
    "link_note": "Link in bio",
    "attribution_tag_url": "https://www.amazon.com/Easy-Maze-Puzzle-Book-Seniors/dp/B0CP3FKPDW/?maas=maas_adg_25F011A818A85AAD95FE1355876C3342_afap_abs&ref_=aa_maas&tag=maas",
    "experiment": true,
-   "experiment_tag": "EXP-ONSCREEN-SCORE",
-   "experiment_note": "Prompt variant SCORE (on-screen line asks for the viewer's score). Compare share rate and average watch time with the SEND reels (Mon, Tue, Thu, Sun).",
+   "experiment_tag": "EXP-MAZEOPEN-STATIC",
+   "experiment_note": "Maze opening variant STATIC (still maze with countdown). Compare average watch time and views with the RACE mazes.",
    "n": 16
   },
   {
@@ -598,8 +592,8 @@
    "thumbnailOffset": 1000,
    "link_note": "No link this month (name the book)",
    "experiment": true,
-   "experiment_tag": "EXP-ONSCREEN-SCORE",
-   "experiment_note": "Prompt variant SCORE (on-screen line asks for the viewer's score). Compare share rate and average watch time with the SEND reels (Mon, Tue, Thu, Sun).",
+   "experiment_tag": "EXP-MAZEOPEN-STATIC",
+   "experiment_note": "Maze opening variant STATIC (still maze with countdown). Compare average watch time and views with the RACE mazes.",
    "n": 17
   },
   {
@@ -686,6 +680,59 @@
    "n": 19
   },
   {
+   "channel": "Instagram",
+   "due_et": "2026-12-31T13:00:00-05:00",
+   "due_bucharest": "2026-12-31T20:00:00+02:00",
+   "day_label": "Thu Dec 31",
+   "time_et": "1:00 PM",
+   "time_bucharest": "Thu 20:00",
+   "book": "Easy Maze Puzzle Book for Seniors",
+   "asin": "B0CP3FKPDW",
+   "attribution_campaign": "LB-Mazes",
+   "format": "Reel 15s · Maze of the Day, circle (beat the clock)",
+   "series": "Maze of the Day",
+   "media_urls": [
+    "https://thelowebooks.github.io/lowebooks-media/2026-w53/thu-maze-circle.mp4"
+   ],
+   "caption": "Circle maze for adults: one more before midnight? 🎆\n\nFind the way from the green dot to the red dot before the timer ends. The solution plays at the end.\n\nSend this to whoever is still up for a puzzle.\n\nFollow @thelowebooks for a new quiz, question or puzzle every day.\n\nLink in bio.\n\n#largeprintmazes #mazepuzzle #puzzlesforseniors #brainteasers",
+   "image_hash": "344f1248a6d6b7aee42f7e68a5c38effb2158fc0da199941fc36eec3f2ff28d6",
+   "thumb": "w53-thu-maze-circle.jpg",
+   "audio": "original synthesised music (tools/scripts/music.py)",
+   "thumbnailOffset": 1000,
+   "link_note": "Link in bio",
+   "attribution_tag_url": "https://www.amazon.com/Easy-Maze-Puzzle-Book-Seniors/dp/B0CP3FKPDW/?maas=maas_adg_25F011A818A85AAD95FE1355876C3342_afap_abs&ref_=aa_maas&tag=maas",
+   "experiment": true,
+   "experiment_tag": "EXP-MAZEOPEN-STATIC",
+   "experiment_note": "Maze opening variant STATIC (still maze with countdown). Compare average watch time and views with the RACE mazes.",
+   "n": 20
+  },
+  {
+   "channel": "Facebook",
+   "due_et": "2026-12-31T13:00:00-05:00",
+   "due_bucharest": "2026-12-31T20:00:00+02:00",
+   "day_label": "Thu Dec 31",
+   "time_et": "1:00 PM",
+   "time_bucharest": "Thu 20:00",
+   "book": "Easy Maze Puzzle Book for Seniors",
+   "asin": "B0CP3FKPDW",
+   "attribution_campaign": "LB-Mazes",
+   "format": "Reel 15s · Maze of the Day, circle (beat the clock)",
+   "series": "Maze of the Day",
+   "media_urls": [
+    "https://thelowebooks.github.io/lowebooks-media/2026-w53/thu-maze-circle.mp4"
+   ],
+   "caption": "One last maze of the year 🧩 Find your way from the green dot to the red dot before the timer ends.\n\nFind it on Amazon: search Rann Lowe Easy Maze Puzzle Book for Seniors.\n\n#largeprintmazes #mazepuzzle #puzzlesforseniors",
+   "image_hash": "344f1248a6d6b7aee42f7e68a5c38effb2158fc0da199941fc36eec3f2ff28d6",
+   "thumb": "w53-thu-maze-circle.jpg",
+   "audio": "original synthesised music (tools/scripts/music.py)",
+   "thumbnailOffset": 1000,
+   "link_note": "No link this month (name the book)",
+   "experiment": true,
+   "experiment_tag": "EXP-MAZEOPEN-STATIC",
+   "experiment_note": "Maze opening variant STATIC (still maze with countdown). Compare average watch time and views with the RACE mazes.",
+   "n": 21
+  },
+  {
    "channel": "Pinterest",
    "due_et": "2026-12-31T16:00:00-05:00",
    "due_bucharest": "2026-12-31T23:00:00+02:00",
@@ -722,7 +769,7 @@
    "title": "Valentines Gifts for Boyfriend Ideas: A Game for Two",
    "alt_text": "Valentine's gift pin listing the rounds and love coupons in a couple game book.",
    "file_name": "p17-valentines-gifts-for-boyfriend-ideas-couple-game-book.png",
-   "n": 20
+   "n": 22
   },
   {
    "channel": "Instagram",
@@ -746,10 +793,7 @@
    "thumbnailOffset": 1000,
    "link_note": "Link in bio",
    "attribution_tag_url": "https://www.amazon.com/300-Questions-About-Me-Yourself/dp/B0CFZGWJYT/?maas=maas_adg_F86D9784DE1215CA0EA93FBCF337B70A_afap_abs&ref_=aa_maas&tag=maas",
-   "experiment": true,
-   "experiment_tag": "EXP-ONSCREEN-SEND",
-   "experiment_note": "Prompt variant SEND (on-screen line asks the viewer to send it). Compare share rate and average watch time with the SCORE reels (Wed, Fri, Sat).",
-   "n": 21
+   "n": 23
   },
   {
    "channel": "Facebook",
@@ -772,10 +816,7 @@
    "audio": "original synthesised music (tools/scripts/music.py)",
    "thumbnailOffset": 1000,
    "link_note": "No link this month (name the book)",
-   "experiment": true,
-   "experiment_tag": "EXP-ONSCREEN-SEND",
-   "experiment_note": "Prompt variant SEND (on-screen line asks the viewer to send it). Compare share rate and average watch time with the SCORE reels (Wed, Fri, Sat).",
-   "n": 22
+   "n": 24
   },
   {
    "channel": "Pinterest",
@@ -815,7 +856,7 @@
    "title": "Questions to Ask Yourself at New Year: 5 Deep Prompts",
    "alt_text": "List of five deep questions to ask yourself at New Year on a pin.",
    "file_name": "p08-questions-to-ask-yourself-new-year-list.png",
-   "n": 23
+   "n": 25
   },
   {
    "channel": "Pinterest",
@@ -855,53 +896,6 @@
    "title": "Music Trivia for Seniors With Answers: 5 Classic Hits",
    "alt_text": "List of five classic music trivia questions with the answers in the description.",
    "file_name": "p09-music-trivia-for-seniors-with-answers-list.png",
-   "n": 24
-  },
-  {
-   "channel": "Instagram",
-   "due_et": "2027-01-01T13:00:00-05:00",
-   "due_bucharest": "2027-01-01T20:00:00+02:00",
-   "day_label": "Fri Jan 1",
-   "time_et": "1:00 PM",
-   "time_bucharest": "Fri 20:00",
-   "book": "300 Questions About Me",
-   "asin": "B0CFZGWJYT",
-   "attribution_campaign": "LB-AboutMe",
-   "format": "Reel 7s · Question reel (1 question, loops)",
-   "series": "Ask Yourself",
-   "media_urls": [
-    "https://thelowebooks.github.io/lowebooks-media/2026-w53/fri-qreel-aboutme.mp4"
-   ],
-   "caption": "If you could pause time once in your life for an hour, when and why would you use this ability?\n\nSay your answer out loud first.\n\nSend this to the person you'd ask.\n\nFollow @thelowebooks for a new quiz, question or puzzle every day.\n\nLink in bio.\n\n#questionstoaskyourself #selfreflection #journalprompts #getcurious",
-   "image_hash": "a0297cd86b24760a2503f5d549a754f598a18d25525762048a0fb5984e434f40",
-   "thumb": "w53-fri-qreel-aboutme.jpg",
-   "audio": "original synthesised music (tools/scripts/music.py)",
-   "thumbnailOffset": 1000,
-   "link_note": "Link in bio",
-   "attribution_tag_url": "https://www.amazon.com/300-Questions-About-Me-Yourself/dp/B0CFZGWJYT/?maas=maas_adg_F86D9784DE1215CA0EA93FBCF337B70A_afap_abs&ref_=aa_maas&tag=maas",
-   "n": 25
-  },
-  {
-   "channel": "Facebook",
-   "due_et": "2027-01-01T13:00:00-05:00",
-   "due_bucharest": "2027-01-01T20:00:00+02:00",
-   "day_label": "Fri Jan 1",
-   "time_et": "1:00 PM",
-   "time_bucharest": "Fri 20:00",
-   "book": "300 Questions About Me",
-   "asin": "B0CFZGWJYT",
-   "attribution_campaign": "LB-AboutMe",
-   "format": "Reel 7s · Question reel (1 question, loops)",
-   "series": "Ask Yourself",
-   "media_urls": [
-    "https://thelowebooks.github.io/lowebooks-media/2026-w53/fri-qreel-aboutme.mp4"
-   ],
-   "caption": "If you could pause time once in your life for an hour, when and why would you use this ability? Say your answer out loud first.\n\nFind it on Amazon: search Rann Lowe 300 Questions About Me.\n\n#questionstoaskyourself #selfreflection #journalprompts",
-   "image_hash": "a0297cd86b24760a2503f5d549a754f598a18d25525762048a0fb5984e434f40",
-   "thumb": "w53-fri-qreel-aboutme.jpg",
-   "audio": "original synthesised music (tools/scripts/music.py)",
-   "thumbnailOffset": 1000,
-   "link_note": "No link this month (name the book)",
    "n": 26
   },
   {
@@ -965,9 +959,6 @@
    "thumbnailOffset": 1000,
    "link_note": "Link in bio",
    "attribution_tag_url": "https://www.amazon.com/Random-Knowledge-Trivia-Book-Chronicles/dp/B0DTKGCK6N?maas=maas_adg_6C622528743027C213D57F0E764093B8_afap_abs&ref_=aa_maas&tag=maas",
-   "experiment": true,
-   "experiment_tag": "EXP-ONSCREEN-SCORE",
-   "experiment_note": "Prompt variant SCORE (on-screen line asks for the viewer's score). Compare share rate and average watch time with the SEND reels (Mon, Tue, Thu, Sun).",
    "n": 28
   },
   {
@@ -991,9 +982,6 @@
    "audio": "original synthesised music (tools/scripts/music.py)",
    "thumbnailOffset": 1000,
    "link_note": "No link this month (name the book)",
-   "experiment": true,
-   "experiment_tag": "EXP-ONSCREEN-SCORE",
-   "experiment_note": "Prompt variant SCORE (on-screen line asks for the viewer's score). Compare share rate and average watch time with the SEND reels (Mon, Tue, Thu, Sun).",
    "n": 29
   },
   {
@@ -1078,53 +1066,6 @@
   },
   {
    "channel": "Instagram",
-   "due_et": "2027-01-02T13:00:00-05:00",
-   "due_bucharest": "2027-01-02T20:00:00+02:00",
-   "day_label": "Sat Jan 2",
-   "time_et": "1:00 PM",
-   "time_bucharest": "Sat 20:00",
-   "book": "300 Questions to Ask Your Parents",
-   "asin": "B0CTGF2LFD",
-   "attribution_campaign": "LB-Parents",
-   "format": "Reel 7s · Question reel (1 question, loops)",
-   "series": "Ask Your Parents",
-   "media_urls": [
-    "https://thelowebooks.github.io/lowebooks-media/2026-w53/sat-qreel-parents.mp4"
-   ],
-   "caption": "Can you describe the house you grew up in and your favorite spot there?\n\nSay your answer out loud first.\n\nSend this to the person you'd ask.\n\nFollow @thelowebooks for a new quiz, question or puzzle every day.\n\nLink in bio.\n\n#questionstoaskyourparents #familystories #conversationstarters #grandparents",
-   "image_hash": "fdd5b6d153723598986001a677a9ea5249426dd0a6c35f592fa46a8598bfe061",
-   "thumb": "w53-sat-qreel-parents.jpg",
-   "audio": "original synthesised music (tools/scripts/music.py)",
-   "thumbnailOffset": 1000,
-   "link_note": "Link in bio",
-   "attribution_tag_url": "https://www.amazon.com/300-Questions-Ask-Your-Parents/dp/B0CTGF2LFD/?maas=maas_adg_C831801A086276355134BECAE4DF5D71_afap_abs&ref_=aa_maas&tag=maas",
-   "n": 32
-  },
-  {
-   "channel": "Facebook",
-   "due_et": "2027-01-02T13:00:00-05:00",
-   "due_bucharest": "2027-01-02T20:00:00+02:00",
-   "day_label": "Sat Jan 2",
-   "time_et": "1:00 PM",
-   "time_bucharest": "Sat 20:00",
-   "book": "300 Questions to Ask Your Parents",
-   "asin": "B0CTGF2LFD",
-   "attribution_campaign": "LB-Parents",
-   "format": "Reel 7s · Question reel (1 question, loops)",
-   "series": "Ask Your Parents",
-   "media_urls": [
-    "https://thelowebooks.github.io/lowebooks-media/2026-w53/sat-qreel-parents.mp4"
-   ],
-   "caption": "Can you describe the house you grew up in and your favorite spot there? Say your answer out loud first.\n\nFind it on Amazon: search Rann Lowe 300 Questions to Ask Your Parents.\n\n#questionstoaskyourparents #familystories #conversationstarters",
-   "image_hash": "fdd5b6d153723598986001a677a9ea5249426dd0a6c35f592fa46a8598bfe061",
-   "thumb": "w53-sat-qreel-parents.jpg",
-   "audio": "original synthesised music (tools/scripts/music.py)",
-   "thumbnailOffset": 1000,
-   "link_note": "No link this month (name the book)",
-   "n": 33
-  },
-  {
-   "channel": "Instagram",
    "due_et": "2027-01-02T18:00:00-05:00",
    "due_bucharest": "2027-01-03T01:00:00+02:00",
    "day_label": "Sat Jan 2",
@@ -1148,7 +1089,7 @@
    "audio": "none (Buffer cannot attach music: this Instagram channel is not connected through Facebook Login)",
    "link_note": "Link in bio",
    "attribution_tag_url": "https://www.amazon.com/300-Questions-Couples-Should-Ask/dp/B0CSF92QC9/?maas=maas_adg_089F2A3FC14CF52E2592D4194A69F516_afap_abs&ref_=aa_maas&tag=maas",
-   "n": 34
+   "n": 32
   },
   {
    "channel": "Facebook",
@@ -1171,7 +1112,7 @@
    "audio": "original synthesised music (tools/scripts/music.py)",
    "thumbnailOffset": 1000,
    "link_note": "No link this month (name the book)",
-   "n": 35
+   "n": 33
   },
   {
    "channel": "Instagram",
@@ -1183,22 +1124,22 @@
    "book": "Easy Maze Puzzle Book for Seniors",
    "asin": "B0CP3FKPDW",
    "attribution_campaign": "LB-Mazes",
-   "format": "Reel 15s · Maze of the Day, hexagon (beat the clock)",
+   "format": "Reel 15s · Maze of the Day, hexagon (race the line)",
    "series": "Maze of the Day",
    "media_urls": [
-    "https://thelowebooks.github.io/lowebooks-media/2026-w53/sat-maze-hexagon.mp4"
+    "https://thelowebooks.github.io/lowebooks-media/2026-w53/sat-maze-hexagon-race.mp4"
    ],
-   "caption": "Hexagon maze: start at the green dot 🟢\n\nFind your way to the finish before the timer runs out. The solution plays at the end.\n\nKeep your own score: did you beat the clock?\n\nFollow @thelowebooks for a new quiz, question or puzzle every day.\n\nLink in bio.\n\n#largeprintmazes #mazepuzzle #puzzlesforseniors #brainteasers",
-   "image_hash": "c42ebf4a194707ec658bf5cde19a447999db33e14e0a28a781bfca321b5cf395",
-   "thumb": "w53-sat-maze-hexagon.jpg",
+   "caption": "Hexagon maze: can you beat the red line? 🟢\n\nStart at the green dot and find the finish before the line gets there.\n\nKeep your own score: did you win?\n\nFollow @thelowebooks for a new quiz, question or puzzle every day.\n\nLink in bio.\n\n#largeprintmazes #mazepuzzle #puzzlesforseniors #brainteasers",
+   "image_hash": "1cdd0ee21265ee8dd36c890a1c9eab4bc56d96b33c4d770c2d4a4424b1549c5d",
+   "thumb": "w53-sat-maze-hexagon-race.jpg",
    "audio": "original synthesised music (tools/scripts/music.py)",
    "thumbnailOffset": 1000,
    "link_note": "Link in bio",
    "attribution_tag_url": "https://www.amazon.com/Easy-Maze-Puzzle-Book-Seniors/dp/B0CP3FKPDW/?maas=maas_adg_25F011A818A85AAD95FE1355876C3342_afap_abs&ref_=aa_maas&tag=maas",
    "experiment": true,
-   "experiment_tag": "EXP-ONSCREEN-SCORE",
-   "experiment_note": "Prompt variant SCORE (on-screen line asks for the viewer's score). Compare share rate and average watch time with the SEND reels (Mon, Tue, Thu, Sun).",
-   "n": 36
+   "experiment_tag": "EXP-MAZEOPEN-RACE",
+   "experiment_note": "Maze opening variant RACE (the solution line moves from the first second). Compare average watch time and views with the STATIC mazes.",
+   "n": 34
   },
   {
    "channel": "Facebook",
@@ -1210,21 +1151,21 @@
    "book": "Easy Maze Puzzle Book for Seniors",
    "asin": "B0CP3FKPDW",
    "attribution_campaign": "LB-Mazes",
-   "format": "Reel 15s · Maze of the Day, hexagon (beat the clock)",
+   "format": "Reel 15s · Maze of the Day, hexagon (race the line)",
    "series": "Maze of the Day",
    "media_urls": [
-    "https://thelowebooks.github.io/lowebooks-media/2026-w53/sat-maze-hexagon.mp4"
+    "https://thelowebooks.github.io/lowebooks-media/2026-w53/sat-maze-hexagon-race.mp4"
    ],
-   "caption": "A hexagon maze for a Saturday 🧩 Start at the green dot and find your way out before the timer runs out.\n\nFind it on Amazon: search Rann Lowe Easy Maze Puzzle Book for Seniors.\n\n#largeprintmazes #mazepuzzle #puzzlesforseniors",
-   "image_hash": "c42ebf4a194707ec658bf5cde19a447999db33e14e0a28a781bfca321b5cf395",
-   "thumb": "w53-sat-maze-hexagon.jpg",
+   "caption": "A hexagon maze race for a Saturday 🧩 Start at the green dot and reach the finish before the red line does.\n\nFind it on Amazon: search Rann Lowe Easy Maze Puzzle Book for Seniors.\n\n#largeprintmazes #mazepuzzle #puzzlesforseniors",
+   "image_hash": "1cdd0ee21265ee8dd36c890a1c9eab4bc56d96b33c4d770c2d4a4424b1549c5d",
+   "thumb": "w53-sat-maze-hexagon-race.jpg",
    "audio": "original synthesised music (tools/scripts/music.py)",
    "thumbnailOffset": 1000,
    "link_note": "No link this month (name the book)",
    "experiment": true,
-   "experiment_tag": "EXP-ONSCREEN-SCORE",
-   "experiment_note": "Prompt variant SCORE (on-screen line asks for the viewer's score). Compare share rate and average watch time with the SEND reels (Mon, Tue, Thu, Sun).",
-   "n": 37
+   "experiment_tag": "EXP-MAZEOPEN-RACE",
+   "experiment_note": "Maze opening variant RACE (the solution line moves from the first second). Compare average watch time and views with the STATIC mazes.",
+   "n": 35
   },
   {
    "channel": "Pinterest",
@@ -1264,7 +1205,7 @@
    "title": "Trivia Questions for Friends: Start Your Trivia Night",
    "alt_text": "Seniors playing cards around a table, with a trivia question about the safety elevator.",
    "file_name": "p12-trivia-questions-for-friends-trivia-night-photo.png",
-   "n": 38
+   "n": 36
   },
   {
    "channel": "Pinterest",
@@ -1310,6 +1251,59 @@
    "experiment": true,
    "experiment_tag": "EXP-PIN-KEYWORD-CANDIDATE",
    "experiment_note": "Candidate keyword phrase from the keyword sheet. Compare impressions with validated and suggest keywords after 6-8 weeks.",
+   "n": 37
+  },
+  {
+   "channel": "Instagram",
+   "due_et": "2027-01-03T13:00:00-05:00",
+   "due_bucharest": "2027-01-03T20:00:00+02:00",
+   "day_label": "Sun Jan 3",
+   "time_et": "1:00 PM",
+   "time_bucharest": "Sun 20:00",
+   "book": "Easy Maze Puzzle Book for Seniors",
+   "asin": "B0CP3FKPDW",
+   "attribution_campaign": "LB-Mazes",
+   "format": "Reel 15s · Maze of the Day, square (race the line)",
+   "series": "Maze of the Day",
+   "media_urls": [
+    "https://thelowebooks.github.io/lowebooks-media/2026-w53/sun-maze-square-race.mp4"
+   ],
+   "caption": "Square maze race: you against the red line 🧩\n\nStart at the green dot and reach the finish before the line does.\n\nSend this to your puzzle partner.\n\nFollow @thelowebooks for a new quiz, question or puzzle every day.\n\nLink in bio.\n\n#largeprintmazes #mazepuzzle #puzzlesforseniors #brainteasers",
+   "image_hash": "eaa9df21817ea010f42d0c09ded2436f0e1da7a848eb80b3b2bf94266831e667",
+   "thumb": "w53-sun-maze-square-race.jpg",
+   "audio": "original synthesised music (tools/scripts/music.py)",
+   "thumbnailOffset": 1000,
+   "link_note": "Link in bio",
+   "attribution_tag_url": "https://www.amazon.com/Easy-Maze-Puzzle-Book-Seniors/dp/B0CP3FKPDW/?maas=maas_adg_25F011A818A85AAD95FE1355876C3342_afap_abs&ref_=aa_maas&tag=maas",
+   "experiment": true,
+   "experiment_tag": "EXP-MAZEOPEN-RACE",
+   "experiment_note": "Maze opening variant RACE (the solution line moves from the first second). Compare average watch time and views with the STATIC mazes.",
+   "n": 38
+  },
+  {
+   "channel": "Facebook",
+   "due_et": "2027-01-03T13:00:00-05:00",
+   "due_bucharest": "2027-01-03T20:00:00+02:00",
+   "day_label": "Sun Jan 3",
+   "time_et": "1:00 PM",
+   "time_bucharest": "Sun 20:00",
+   "book": "Easy Maze Puzzle Book for Seniors",
+   "asin": "B0CP3FKPDW",
+   "attribution_campaign": "LB-Mazes",
+   "format": "Reel 15s · Maze of the Day, square (race the line)",
+   "series": "Maze of the Day",
+   "media_urls": [
+    "https://thelowebooks.github.io/lowebooks-media/2026-w53/sun-maze-square-race.mp4"
+   ],
+   "caption": "A Sunday maze race 🧩 Start at the green dot and beat the red line to the finish.\n\nFind it on Amazon: search Rann Lowe Easy Maze Puzzle Book for Seniors.\n\n#largeprintmazes #mazepuzzle #puzzlesforseniors",
+   "image_hash": "eaa9df21817ea010f42d0c09ded2436f0e1da7a848eb80b3b2bf94266831e667",
+   "thumb": "w53-sun-maze-square-race.jpg",
+   "audio": "original synthesised music (tools/scripts/music.py)",
+   "thumbnailOffset": 1000,
+   "link_note": "No link this month (name the book)",
+   "experiment": true,
+   "experiment_tag": "EXP-MAZEOPEN-RACE",
+   "experiment_note": "Maze opening variant RACE (the solution line moves from the first second). Compare average watch time and views with the STATIC mazes.",
    "n": 39
   },
   {
@@ -1376,9 +1370,6 @@
    "thumbnailOffset": 1000,
    "link_note": "Link in bio",
    "attribution_tag_url": "https://www.amazon.com/300-Questions-Ask-Your-Parents/dp/B0CTGF2LFD/?maas=maas_adg_C831801A086276355134BECAE4DF5D71_afap_abs&ref_=aa_maas&tag=maas",
-   "experiment": true,
-   "experiment_tag": "EXP-ONSCREEN-SEND",
-   "experiment_note": "Prompt variant SEND (on-screen line asks the viewer to send it). Compare share rate and average watch time with the SCORE reels (Wed, Fri, Sat).",
    "n": 41
   },
   {
@@ -1402,9 +1393,6 @@
    "audio": "original synthesised music (tools/scripts/music.py)",
    "thumbnailOffset": 1000,
    "link_note": "No link this month (name the book)",
-   "experiment": true,
-   "experiment_tag": "EXP-ONSCREEN-SEND",
-   "experiment_note": "Prompt variant SEND (on-screen line asks the viewer to send it). Compare share rate and average watch time with the SCORE reels (Wed, Fri, Sat).",
    "n": 42
   },
   {

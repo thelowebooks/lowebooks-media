@@ -1,5 +1,6 @@
 """Shared 1080x1920 video shell in the brand system (used by make_timer, make_trivia, make_maze).
-cfg: {book, kind:'quiz'|'maze', hook, prompt, qs:[{q, options?, answer?}], maze_dir?, secs?, endH, endSub, follow?, tomorrow?}
+cfg: {book, kind:'quiz'|'maze', hook, prompt, qs:[{q, options?, answer?}], maze_dir?, secs?, race?, endH, endSub, follow?, tomorrow?}
+race (maze only): the solution line starts moving at 0.6 s and reaches the finish as the timer ends.
 Opens on question 1 (or the maze) with the timer running. Quiz without answers shows the next question directly."""
 import json
 from brand import BOOKS, CSS, e, vars_, header, footer
@@ -60,7 +61,8 @@ if (C.kind==='maze') {
   for(let i=0;i<=60;i++){const im=new Image(); PRE.push(new Promise(r=>{im.onload=r;im.onerror=()=>r()})); im.src=`${C.maze_dir}/path_${String(i).padStart(3,'0')}.png`;}
   window.draw=t=>{const up=t>=SECS; document.getElementById('secs').textContent=up?"Time's up":Math.ceil(SECS-t);
     document.getElementById('barw').style.visibility=up?'hidden':'visible'; document.getElementById('bar').style.width=clamp((SECS-t)/SECS,0,1)*100+'%';
-    const p=document.getElementById('path'); if(t>=SECS+0.4){p.src=`${C.maze_dir}/path_${String(Math.round(clamp((t-SECS-0.4)/DRAW,0,1)*60)).padStart(3,'0')}.png`;p.style.opacity=1}else p.style.opacity=0;};
+    const p=document.getElementById('path'), at=C.race?clamp((t-0.6)/(SECS-0.6),0,1):clamp((t-SECS-0.4)/DRAW,0,1);
+    if(C.race||t>=SECS+0.4){const src=`${C.maze_dir}/path_${String(Math.round(at*60)).padStart(3,'0')}.png`; if(p.getAttribute('src')!==src)p.src=src; p.style.opacity=1}else p.style.opacity=0;};
 } else if (C.kind==='list') {
   END=8.5;
   play.innerHTML = head + `<div class="lis">${C.items.map((q,i)=>`<div class="tile li display" id="li${i}"><b>${i+1}</b><span>${q}</span></div>`).join('')}</div><div class="prompt">${C.prompt}</div>`;
