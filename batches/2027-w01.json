@@ -1,13 +1,13 @@
 {
  "week": "2027-w01",
  "range": "Mon Jan 4 to Sun Jan 10, 2027",
- "status": "Couples half: waiting for your approval",
+ "status": "Couples half: approved 31 Dec, all 28 scheduled in Buffer",
  "timezone_note": "US Eastern; Bucharest is 7 hours ahead",
  "facebookLinksThisMonth": 0,
  "experiment": {},
  "lede": "The Valentine's push: the couples posts for Jan 4 to 10. Mazes and trivia for the other books (3 videos, about 8 pins) are added in the Saturday batch. The Rose Ruby Heist and Couple Game Night Book have no tracking tags yet, so their pins use plain links.",
  "footer_times": "Times are planned in US Eastern and shown with Bucharest time.",
- "handoff": "Couples posts below are complete. The weekly run should add ONLY the non-couples posts to this week (3 maze/trivia videos, about 8 pins at 12:00 and 21:00 ET that do not collide), and keep these unchanged.",
+ "handoff": "Couples posts below are complete. The weekly run should add ONLY the non-couples posts to this week (3 maze/trivia videos, about 8 pins at 12:00 and 21:00 ET that do not collide), and keep these unchanged. The 28 couples posts are already approved and scheduled (31 Dec): do not schedule them again.",
  "posts": [
   {
    "channel": "Pinterest",
