@@ -11,6 +11,7 @@ BOOKS = {
  'mazes':   dict(acc='#2E7D4F', on=CREAM, chip='Easy Maze Puzzles', series='Maze of the Day', title='Easy Maze Puzzle Book for Seniors'),
  'random':  dict(acc='#2B4C9B', on=CREAM, chip='Random Knowledge', series='Quick Trivia', title='Random Knowledge Trivia Book'),
  'gamenight': dict(acc='#A61E4D', on=CREAM, chip='Couple Game Night', series='Who Knows Who Better?', title='Couple Game Night Book'),
+ 'heist': dict(acc='#6B0F2A', on=CREAM, chip='The Rose Ruby Heist', series='Date Night Case File', title='The Rose Ruby Heist'),
 }
 e = html.escape
 
