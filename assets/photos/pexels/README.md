@@ -8,5 +8,5 @@
 - Never present a photo as a real customer, a review, or someone reading or using the book. Never add the book cover into the people's hands. Never claim the people endorse the books.
 - Each photo is used at most twice in total, with a different crop and layout each time. Log every use in `usage.csv` (date, batch week, file, pin number, crop).
 - Never upload the plain photo by itself as a pin. Every pin must be a new composite image.
-- About 3-4 photo-scene pins a week at most; the rest stay in template families A-D.
+- Most Pinterest pins should use a photo scene (Rares, 31 Dec 2026).
 - Match the photo theme to the book: couples → Couples; parents-grandparents → Parents, Memory Lane gift pins; journaling → About Me; seniors-puzzles → Mazes; trivia-nostalgia → Memory Lane, Random Knowledge; gifts-seasons → gift pins for any book; scene → any book.
