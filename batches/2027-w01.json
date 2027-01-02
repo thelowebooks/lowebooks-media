@@ -1,11 +1,19 @@
 {
  "week": "2027-w01",
  "range": "Mon Jan 4 to Sun Jan 10, 2027",
- "status": "Couples half: approved 31 Dec, all 28 scheduled in Buffer",
+ "status": "Couples half approved 31 Dec and scheduled in Buffer (posts 1-28). Non-couples half (posts 29-41) waiting for your approval.",
  "timezone_note": "US Eastern; Bucharest is 7 hours ahead",
  "facebookLinksThisMonth": 0,
- "experiment": {},
- "lede": "The Valentine's push: the couples posts for Jan 4 to 10. Mazes and trivia for the other books (3 videos, about 8 pins) are added in the Saturday batch. The Rose Ruby Heist and Couple Game Night Book have no tracking tags yet, so their pins use plain links.",
+ "experiment": {
+  "variable": "TIMER",
+  "variants": {
+   "EXP-TIMER-5S": "maze with a 5 s clock (Thu)",
+   "EXP-TIMER-10S": "maze with a 10 s clock (Sat)"
+  },
+  "measure": "views and average watch, Instagram and Facebook; only two maze reels this week, so a hint at most",
+  "also": "EXP-PIN-BOARD-PUZZLE: one maze pin on the Puzzle Books For Adults board"
+ },
+ "lede": "The Valentine's push: posts 1-28 (couples, Heist and Game Night) are already approved and scheduled, so leave them alone. New for approval: posts 29-41, the other books: 3 reels (each on Instagram and Facebook) and 7 pins. Mazes and Memory Lane go out on Tue, Thu and Sat at 8 PM ET; pins fill the free slots. Facebook posts carry no links (December is over the cap). Pins link to each book's Pinterest Attribution tag.",
  "footer_times": "Times are planned in US Eastern and shown with Bucharest time.",
  "handoff": "Couples posts below are complete. The weekly run should add ONLY the non-couples posts to this week (3 maze/trivia videos, about 8 pins at 12:00 and 21:00 ET that do not collide), and keep these unchanged. The 28 couples posts are already approved and scheduled (31 Dec): do not schedule them again.",
  "posts": [
@@ -121,6 +129,46 @@
   },
   {
    "channel": "Pinterest",
+   "book": "300 Questions About Me",
+   "asin": "B0CFZGWJYT",
+   "attribution_campaign": "LB-AboutMe",
+   "format": "Pin 1000×1500 · family E (photo scene)",
+   "series": "Ask Yourself",
+   "media_urls": [
+    "https://thelowebooks.github.io/lowebooks-media/2027-w01/pins/w01-n1-journal-prompts-for-self-discovery-new-year-window.png"
+   ],
+   "caption": "Journal prompts for self discovery to start the new year: write about how you want to grow, what you wish to try and what matters most. 300 Questions About Me by Rann Lowe has room for your answers. Great get to know yourself questions.",
+   "image_hash": "d30bd1debb90d1725fa34d955caab02153f1332319dde819c152af6a87f6399e",
+   "thumb": "w01-n1-journal-prompts-for-self-discovery-new-year-window.jpg",
+   "link_note": "Amazon Attribution link",
+   "destination_url": "https://www.amazon.com/300-Questions-About-Me-Yourself/dp/B0CFZGWJYT/?maas=maas_adg_815E3F7A2F560F75CDF3B2906983BBF1_afap_abs&ref_=aa_maas&tag=maas",
+   "attribution_tag_url": "https://www.amazon.com/300-Questions-About-Me-Yourself/dp/B0CFZGWJYT/?maas=maas_adg_815E3F7A2F560F75CDF3B2906983BBF1_afap_abs&ref_=aa_maas&tag=maas",
+   "board": "Questions to Ask Yourself",
+   "board_id": "1082552897870990990",
+   "primary_keyword": "journal prompts for self discovery",
+   "keyword_status": "suggest",
+   "secondary_keywords": [
+    "journal prompts",
+    "get to know yourself questions"
+   ],
+   "template_family": "E (photo scene)",
+   "photo_file": "woman-journal-window.jpg",
+   "image_type": "pexels",
+   "season": "New Year (Jan 4-11 peak)",
+   "mix": "seasonal",
+   "slot": "12:00 PM",
+   "title": "Journal Prompts for Self Discovery: 300 Questions to Ask Yourself This New Year",
+   "alt_text": "Woman writing in a journal by a window, with a card asking: How do you aspire to grow or change as a person in the coming year?",
+   "file_name": "w01-n1-journal-prompts-for-self-discovery-new-year-window.png",
+   "due_et": "2027-01-05T12:00:00-05:00",
+   "due_bucharest": "2027-01-05T19:00:00+02:00",
+   "day_label": "Tue Jan 5",
+   "time_et": "12:00 PM",
+   "time_bucharest": "Tue 19:00",
+   "n": 29
+  },
+  {
+   "channel": "Pinterest",
    "due_et": "2027-01-05T16:00:00-05:00",
    "due_bucharest": "2027-01-05T23:00:00+02:00",
    "day_label": "Tue Jan 5",
@@ -187,6 +235,51 @@
    "n": 8
   },
   {
+   "channel": "Instagram",
+   "format": "Reel 14s · Memory Lane Quiz, 2 questions",
+   "caption": "Old TV and movie trivia for seniors: can you get 2 for 2? 🎬\n\nTwo questions, five seconds each. The answers come up on screen.\n\nSend this to whoever loves classic TV.\n\nFollow @thelowebooks for a new quiz, question or puzzle every day.\n\nLink in bio.\n\n#oldtvtrivia #triviaforseniors #classictv #memorylane",
+   "link_note": "Link in bio",
+   "attribution_tag_url": "https://www.amazon.com/Memory-Lane-Trivia-Book-Seniors/dp/B0CFCPF76B?maas=maas_adg_1903A0FC8E42DDFB297B7DCF078E2442_afap_abs&ref_=aa_maas&tag=maas",
+   "book": "Memory Lane Trivia Book for Seniors",
+   "asin": "B0CFCPF76B",
+   "attribution_campaign": "LB-Memory",
+   "series": "Memory Lane Quiz",
+   "media_urls": [
+    "https://thelowebooks.github.io/lowebooks-media/2027-w01/tue-memory-quiz.mp4"
+   ],
+   "thumb": "w01-tue-memory-quiz.jpg",
+   "thumbnailOffset": 1000,
+   "audio": "original synthesised music (tools/scripts/music.py)",
+   "due_et": "2027-01-05T20:00:00-05:00",
+   "due_bucharest": "2027-01-06T03:00:00+02:00",
+   "day_label": "Tue Jan 5",
+   "time_et": "8:00 PM",
+   "time_bucharest": "Wed 03:00",
+   "n": 30
+  },
+  {
+   "channel": "Facebook",
+   "format": "Reel 14s · Memory Lane Quiz, 2 questions",
+   "caption": "Old TV and movie trivia: can you name the butler on The Addams Family and the director of E.T.? Two questions, five seconds each. 🎬 Send it to someone who grew up with classic TV.\n\nFind it on Amazon: search Rann Lowe Memory Lane Trivia Book for Seniors.\n\n#TriviaForSeniors #ClassicTV",
+   "link_note": "No link (name the book)",
+   "book": "Memory Lane Trivia Book for Seniors",
+   "asin": "B0CFCPF76B",
+   "attribution_campaign": "LB-Memory",
+   "series": "Memory Lane Quiz",
+   "media_urls": [
+    "https://thelowebooks.github.io/lowebooks-media/2027-w01/tue-memory-quiz.mp4"
+   ],
+   "thumb": "w01-tue-memory-quiz.jpg",
+   "thumbnailOffset": 1000,
+   "audio": "original synthesised music (tools/scripts/music.py)",
+   "due_et": "2027-01-05T20:00:00-05:00",
+   "due_bucharest": "2027-01-06T03:00:00+02:00",
+   "day_label": "Tue Jan 5",
+   "time_et": "8:00 PM",
+   "time_bucharest": "Wed 03:00",
+   "n": 31
+  },
+  {
    "channel": "Pinterest",
    "due_et": "2027-01-05T21:00:00-05:00",
    "due_bucharest": "2027-01-06T04:00:00+02:00",
@@ -208,6 +301,46 @@
    "destination_url": "https://www.amazon.com/dp/B0HYFCMSFH",
    "link_note": "Plain Amazon link, no tracking tag yet",
    "n": 9
+  },
+  {
+   "channel": "Pinterest",
+   "book": "Easy Maze Puzzle Book for Seniors",
+   "asin": "B0CP3FKPDW",
+   "attribution_campaign": "LB-Mazes",
+   "format": "Pin 1000×1500 · family E (photo scene)",
+   "series": "Maze of the Day",
+   "media_urls": [
+    "https://thelowebooks.github.io/lowebooks-media/2027-w01/pins/w01-n2-activities-for-seniors-at-home-maze-photo.png"
+   ],
+   "caption": "Activities for seniors at home that need only a pencil: large print maze puzzles for adults. Start at the green dot and find the red dot. Easy Maze Puzzle Book for Seniors by Rann Lowe is a screen-free idea for a quiet afternoon.",
+   "image_hash": "4c143d641bdfa88f927aebceaf4822172c665c217bfca5233a15e989706d775e",
+   "thumb": "w01-n2-activities-for-seniors-at-home-maze-photo.jpg",
+   "link_note": "Amazon Attribution link",
+   "destination_url": "https://www.amazon.com/Easy-Maze-Puzzle-Book-Seniors/dp/B0CP3FKPDW/?maas=maas_adg_AA2B34BFC64920A664BCA6E21D4CC1A5_afap_abs&ref_=aa_maas&tag=maas",
+   "attribution_tag_url": "https://www.amazon.com/Easy-Maze-Puzzle-Book-Seniors/dp/B0CP3FKPDW/?maas=maas_adg_AA2B34BFC64920A664BCA6E21D4CC1A5_afap_abs&ref_=aa_maas&tag=maas",
+   "board": "Activities for Seniors",
+   "board_id": "1082552897870990009",
+   "primary_keyword": "activities for seniors at home",
+   "keyword_status": "suggest",
+   "secondary_keywords": [
+    "puzzles for seniors",
+    "maze puzzles for adults"
+   ],
+   "template_family": "E (photo scene)",
+   "photo_file": "senior-hands-coloring.jpg",
+   "image_type": "pexels",
+   "season": "evergreen (winter)",
+   "mix": "evergreen",
+   "slot": "9:00 AM",
+   "title": "Activities for Seniors at Home: Large Print Maze Puzzles for Adults",
+   "alt_text": "Older person's hand holding a pencil over paper at a table, with a card reading: Start at the green dot. Find the red dot. Pencil ready?",
+   "file_name": "w01-n2-activities-for-seniors-at-home-maze-photo.png",
+   "due_et": "2027-01-06T09:00:00-05:00",
+   "due_bucharest": "2027-01-06T16:00:00+02:00",
+   "day_label": "Wed Jan 6",
+   "time_et": "9:00 AM",
+   "time_bucharest": "Wed 16:00",
+   "n": 32
   },
   {
    "channel": "Pinterest",
@@ -321,6 +454,46 @@
   },
   {
    "channel": "Pinterest",
+   "book": "300 Questions to Ask Your Parents",
+   "asin": "B0CTGF2LFD",
+   "attribution_campaign": "LB-Parents",
+   "format": "Pin 1000×1500 · family E (photo scene)",
+   "series": "Ask Your Parents",
+   "media_urls": [
+    "https://thelowebooks.github.io/lowebooks-media/2027-w01/pins/w01-n3-questions-to-ask-your-mom-about-her-life-kitchen-photo.png"
+   ],
+   "caption": "Questions to ask your mom about her life, from childhood memories to proud moments. 300 Questions to Ask Your Parents by Rann Lowe has conversation starters for family dinners and room to write her answers. Send it to your mom.",
+   "image_hash": "1efac92a3e827c701db202c84ab99ed1fa90e0e837236eaf7eb5938e095cd5a1",
+   "thumb": "w01-n3-questions-to-ask-your-mom-about-her-life-kitchen-photo.jpg",
+   "link_note": "Amazon Attribution link",
+   "destination_url": "https://www.amazon.com/300-Questions-Ask-Your-Parents/dp/B0CTGF2LFD/?maas=maas_adg_CD63DE94F58107175280CD5DC14F7830_afap_abs&ref_=aa_maas&tag=maas",
+   "attribution_tag_url": "https://www.amazon.com/300-Questions-Ask-Your-Parents/dp/B0CTGF2LFD/?maas=maas_adg_CD63DE94F58107175280CD5DC14F7830_afap_abs&ref_=aa_maas&tag=maas",
+   "board": "Questions to Ask Your Parents",
+   "board_id": "1082552897870989982",
+   "primary_keyword": "questions to ask your mom about her life",
+   "keyword_status": "suggest",
+   "secondary_keywords": [
+    "conversation starters for family",
+    "deep questions to ask"
+   ],
+   "template_family": "E (photo scene)",
+   "photo_file": "mother-adult-daughter-kitchen.jpg",
+   "image_type": "pexels",
+   "season": "Mother's Day (early index)",
+   "mix": "evergreen",
+   "slot": "12:00 PM",
+   "title": "Questions to Ask Your Mom About Her Life: 300 Conversation Starters for Family",
+   "alt_text": "Adult daughter and her mother in a kitchen, with a card asking: Can you describe a moment when you were particularly proud as a parent?",
+   "file_name": "w01-n3-questions-to-ask-your-mom-about-her-life-kitchen-photo.png",
+   "due_et": "2027-01-07T12:00:00-05:00",
+   "due_bucharest": "2027-01-07T19:00:00+02:00",
+   "day_label": "Thu Jan 7",
+   "time_et": "12:00 PM",
+   "time_bucharest": "Thu 19:00",
+   "n": 33
+  },
+  {
+   "channel": "Pinterest",
    "due_et": "2027-01-07T16:00:00-05:00",
    "due_bucharest": "2027-01-07T23:00:00+02:00",
    "day_label": "Thu Jan 7",
@@ -344,6 +517,57 @@
    "n": 15
   },
   {
+   "channel": "Instagram",
+   "format": "Reel 9s · Maze of the Day, circle, 5 s timer",
+   "caption": "Maze puzzle for adults: can you solve it in 5 seconds? ⏱️\n\nStart at the green dot. The solution shows when the time is up.\n\nSend this to a maze fan.\n\nFollow @thelowebooks for a new quiz, question or puzzle every day.\n\nLink in bio.\n\n#mazepuzzle #mazesforadults #brainteasers #puzzlesforseniors",
+   "link_note": "Link in bio",
+   "attribution_tag_url": "https://www.amazon.com/Easy-Maze-Puzzle-Book-Seniors/dp/B0CP3FKPDW/?maas=maas_adg_25F011A818A85AAD95FE1355876C3342_afap_abs&ref_=aa_maas&tag=maas",
+   "book": "Easy Maze Puzzle Book for Seniors",
+   "asin": "B0CP3FKPDW",
+   "attribution_campaign": "LB-Mazes",
+   "series": "Maze of the Day",
+   "media_urls": [
+    "https://thelowebooks.github.io/lowebooks-media/2027-w01/thu-maze-circle-5s.mp4"
+   ],
+   "thumb": "w01-thu-maze-circle-5s.jpg",
+   "thumbnailOffset": 1000,
+   "audio": "original synthesised music (tools/scripts/music.py)",
+   "due_et": "2027-01-07T20:00:00-05:00",
+   "due_bucharest": "2027-01-08T03:00:00+02:00",
+   "day_label": "Thu Jan 7",
+   "time_et": "8:00 PM",
+   "time_bucharest": "Fri 03:00",
+   "experiment": true,
+   "experiment_tag": "EXP-TIMER-5S",
+   "experiment_note": "Timer variable: 5 s clock (this reel) against the 10 s clock (Sat reel and the last three weeks of maze reels, median about 118 views). Only one 5 s reel this week, so this is a hint, not a result.",
+   "n": 34
+  },
+  {
+   "channel": "Facebook",
+   "format": "Reel 9s · Maze of the Day, circle, 5 s timer",
+   "caption": "Can you solve this maze in 5 seconds? ⏱️ Start at the green dot and find the red one. The solution shows when time is up. Send it to a maze fan.\n\nFind it on Amazon: search Rann Lowe Easy Maze Puzzle Book for Seniors.\n\n#MazePuzzles #PuzzlesForSeniors",
+   "link_note": "No link (name the book)",
+   "book": "Easy Maze Puzzle Book for Seniors",
+   "asin": "B0CP3FKPDW",
+   "attribution_campaign": "LB-Mazes",
+   "series": "Maze of the Day",
+   "media_urls": [
+    "https://thelowebooks.github.io/lowebooks-media/2027-w01/thu-maze-circle-5s.mp4"
+   ],
+   "thumb": "w01-thu-maze-circle-5s.jpg",
+   "thumbnailOffset": 1000,
+   "audio": "original synthesised music (tools/scripts/music.py)",
+   "due_et": "2027-01-07T20:00:00-05:00",
+   "due_bucharest": "2027-01-08T03:00:00+02:00",
+   "day_label": "Thu Jan 7",
+   "time_et": "8:00 PM",
+   "time_bucharest": "Fri 03:00",
+   "experiment": true,
+   "experiment_tag": "EXP-TIMER-5S",
+   "experiment_note": "Timer variable: 5 s clock (this reel) against the 10 s clock (Sat reel and the last three weeks of maze reels, median about 118 views). Only one 5 s reel this week, so this is a hint, not a result.",
+   "n": 35
+  },
+  {
    "channel": "Pinterest",
    "due_et": "2027-01-07T21:00:00-05:00",
    "due_bucharest": "2027-01-08T04:00:00+02:00",
@@ -365,6 +589,46 @@
    "destination_url": "https://www.amazon.com/dp/B0HX7JBQY6",
    "link_note": "Plain Amazon link, no tracking tag yet",
    "n": 16
+  },
+  {
+   "channel": "Pinterest",
+   "book": "Memory Lane Trivia Book for Seniors",
+   "asin": "B0CFCPF76B",
+   "attribution_campaign": "LB-Memory",
+   "format": "Pin 1000×1500 · family E (photo scene)",
+   "series": "Memory Lane Quiz",
+   "media_urls": [
+    "https://thelowebooks.github.io/lowebooks-media/2027-w01/pins/w01-n4-trivia-questions-for-seniors-vintage-radios.png"
+   ],
+   "caption": "Trivia questions for seniors with answers: who performed the duet \"Islands in the Stream\"? Answer: Kenny Rogers and Dolly Parton. More music trivia for seniors in Memory Lane Trivia Book for Seniors by Rann Lowe.",
+   "image_hash": "c803fb47ab3475c1519ade16dff8bf67f95495ed3d70244f9e0f9f6e801c7235",
+   "thumb": "w01-n4-trivia-questions-for-seniors-vintage-radios.jpg",
+   "link_note": "Amazon Attribution link",
+   "destination_url": "https://www.amazon.com/Memory-Lane-Trivia-Book-Seniors/dp/B0CFCPF76B?maas=maas_adg_BFE1FD5B2FB6F520D0D3A107B688A095_afap_abs&ref_=aa_maas&tag=maas",
+   "attribution_tag_url": "https://www.amazon.com/Memory-Lane-Trivia-Book-Seniors/dp/B0CFCPF76B?maas=maas_adg_BFE1FD5B2FB6F520D0D3A107B688A095_afap_abs&ref_=aa_maas&tag=maas",
+   "board": "Activities for Seniors",
+   "board_id": "1082552897870990009",
+   "primary_keyword": "trivia questions for seniors",
+   "keyword_status": "suggest",
+   "secondary_keywords": [
+    "music trivia for seniors with answers",
+    "trivia game for seniors"
+   ],
+   "template_family": "E (photo scene)",
+   "photo_file": "vintage-radios.jpg",
+   "image_type": "pexels",
+   "season": "evergreen",
+   "mix": "evergreen",
+   "slot": "9:00 AM",
+   "title": "Trivia Questions for Seniors: Can You Name the Duet?",
+   "alt_text": "Vintage radio on a shelf with a card asking who performed the duet Islands in the Stream.",
+   "file_name": "w01-n4-trivia-questions-for-seniors-vintage-radios.png",
+   "due_et": "2027-01-08T09:00:00-05:00",
+   "due_bucharest": "2027-01-08T16:00:00+02:00",
+   "day_label": "Fri Jan 8",
+   "time_et": "9:00 AM",
+   "time_bucharest": "Fri 16:00",
+   "n": 36
   },
   {
    "channel": "Pinterest",
@@ -478,6 +742,46 @@
   },
   {
    "channel": "Pinterest",
+   "book": "Random Knowledge Trivia Book",
+   "asin": "B0DTKGCK6N",
+   "attribution_campaign": "LB-Random",
+   "format": "Pin 1000×1500 · family E (photo scene)",
+   "series": "Quick Trivia",
+   "media_urls": [
+    "https://thelowebooks.github.io/lowebooks-media/2027-w01/pins/w01-n5-trivia-questions-and-answers-camel-hump.png"
+   ],
+   "caption": "Trivia questions and answers for your next trivia night: what unique feature does a camel’s hump have? Answer: B, it stores fat. More fun facts in Random Knowledge Trivia Book by Rann Lowe, with multiple choice questions for adults.",
+   "image_hash": "f16f22a2871b2bacaba3644ffd37a6a0e0c86db0e4ed87a09cb5ffcbec557993",
+   "thumb": "w01-n5-trivia-questions-and-answers-camel-hump.jpg",
+   "link_note": "Amazon Attribution link",
+   "destination_url": "https://www.amazon.com/Random-Knowledge-Trivia-Book-Chronicles/dp/B0DTKGCK6N?maas=maas_adg_09CF6EBD5779CC7E3CE00C29501FF972_afap_abs&ref_=aa_maas&tag=maas",
+   "attribution_tag_url": "https://www.amazon.com/Random-Knowledge-Trivia-Book-Chronicles/dp/B0DTKGCK6N?maas=maas_adg_09CF6EBD5779CC7E3CE00C29501FF972_afap_abs&ref_=aa_maas&tag=maas",
+   "board": "Trivia Questions & Fun Facts",
+   "board_id": "1082552897870990345",
+   "primary_keyword": "trivia questions and answers",
+   "keyword_status": "suggest",
+   "secondary_keywords": [
+    "trivia night",
+    "fun facts"
+   ],
+   "template_family": "E (photo scene)",
+   "photo_file": "crossword-coffee-table.jpg",
+   "image_type": "pexels",
+   "season": "Trivia night (Jan 25 peak)",
+   "mix": "seasonal",
+   "slot": "12:00 PM",
+   "title": "Trivia Questions and Answers: What Does a Camel’s Hump Store?",
+   "alt_text": "Coffee, books and a crossword on a wooden table, with a trivia card asking what a camel’s hump stores, with four answer choices.",
+   "file_name": "w01-n5-trivia-questions-and-answers-camel-hump.png",
+   "due_et": "2027-01-09T12:00:00-05:00",
+   "due_bucharest": "2027-01-09T19:00:00+02:00",
+   "day_label": "Sat Jan 9",
+   "time_et": "12:00 PM",
+   "time_bucharest": "Sat 19:00",
+   "n": 37
+  },
+  {
+   "channel": "Pinterest",
    "due_et": "2027-01-09T16:00:00-05:00",
    "due_bucharest": "2027-01-09T23:00:00+02:00",
    "day_label": "Sat Jan 9",
@@ -541,6 +845,97 @@
    "thumb": "w01-sat-carousel-game_0.jpg",
    "link_note": "No link (name the book)",
    "n": 24
+  },
+  {
+   "channel": "Instagram",
+   "format": "Reel 15s · Maze of the Day, hexagon, 10 s timer",
+   "caption": "Large print maze for seniors: 10 seconds, green dot to red dot. ⏱️\n\nSolve it with your eyes first. The solution shows when time is up.\n\nSend this to your mom or grandma.\n\nFollow @thelowebooks for a new quiz, question or puzzle every day.\n\nLink in bio.\n\n#largeprintmazes #mazepuzzle #puzzlesforseniors #grandma",
+   "link_note": "Link in bio",
+   "attribution_tag_url": "https://www.amazon.com/Easy-Maze-Puzzle-Book-Seniors/dp/B0CP3FKPDW/?maas=maas_adg_25F011A818A85AAD95FE1355876C3342_afap_abs&ref_=aa_maas&tag=maas",
+   "book": "Easy Maze Puzzle Book for Seniors",
+   "asin": "B0CP3FKPDW",
+   "attribution_campaign": "LB-Mazes",
+   "series": "Maze of the Day",
+   "media_urls": [
+    "https://thelowebooks.github.io/lowebooks-media/2027-w01/sat-maze-hexagon-10s.mp4"
+   ],
+   "thumb": "w01-sat-maze-hexagon-10s.jpg",
+   "thumbnailOffset": 1000,
+   "audio": "original synthesised music (tools/scripts/music.py)",
+   "due_et": "2027-01-09T20:00:00-05:00",
+   "due_bucharest": "2027-01-10T03:00:00+02:00",
+   "day_label": "Sat Jan 9",
+   "time_et": "8:00 PM",
+   "time_bucharest": "Sun 03:00",
+   "experiment": true,
+   "experiment_tag": "EXP-TIMER-10S",
+   "experiment_note": "Timer variable: 10 s clock (this reel) against the 5 s clock (Thu reel). Baseline: maze reels with a 10 s clock had a median of about 118 Instagram views.",
+   "n": 38
+  },
+  {
+   "channel": "Facebook",
+   "format": "Reel 15s · Maze of the Day, hexagon, 10 s timer",
+   "caption": "Large print maze for seniors: 10 seconds, green dot to red dot. ⏱️ Solve it with your eyes first. Send it to your mom or grandma.\n\nFind it on Amazon: search Rann Lowe Easy Maze Puzzle Book for Seniors.\n\n#LargePrintMazes #PuzzlesForSeniors",
+   "link_note": "No link (name the book)",
+   "book": "Easy Maze Puzzle Book for Seniors",
+   "asin": "B0CP3FKPDW",
+   "attribution_campaign": "LB-Mazes",
+   "series": "Maze of the Day",
+   "media_urls": [
+    "https://thelowebooks.github.io/lowebooks-media/2027-w01/sat-maze-hexagon-10s.mp4"
+   ],
+   "thumb": "w01-sat-maze-hexagon-10s.jpg",
+   "thumbnailOffset": 1000,
+   "audio": "original synthesised music (tools/scripts/music.py)",
+   "due_et": "2027-01-09T20:00:00-05:00",
+   "due_bucharest": "2027-01-10T03:00:00+02:00",
+   "day_label": "Sat Jan 9",
+   "time_et": "8:00 PM",
+   "time_bucharest": "Sun 03:00",
+   "experiment": true,
+   "experiment_tag": "EXP-TIMER-10S",
+   "experiment_note": "Timer variable: 10 s clock (this reel) against the 5 s clock (Thu reel). Baseline: maze reels with a 10 s clock had a median of about 118 Instagram views.",
+   "n": 39
+  },
+  {
+   "channel": "Pinterest",
+   "book": "300 Questions About Me",
+   "asin": "B0CFZGWJYT",
+   "attribution_campaign": "LB-AboutMe",
+   "format": "Pin 1000×1500 · family B (list)",
+   "series": "Ask Yourself",
+   "media_urls": [
+    "https://thelowebooks.github.io/lowebooks-media/2027-w01/pins/w01-n6-questions-to-ask-yourself-january-list.png"
+   ],
+   "caption": "Questions to ask yourself in January: childhood hobbies, something new to try, finding solace and what a life well-lived looks like. Deep questions to ask yourself from 300 Questions About Me by Rann Lowe. Save it for a quiet evening with a journal.",
+   "image_hash": "7211bd64007d14e38c3410145f4e7555a351cc86b380daa175dce26d0daa3485",
+   "thumb": "w01-n6-questions-to-ask-yourself-january-list.jpg",
+   "link_note": "Amazon Attribution link",
+   "destination_url": "https://www.amazon.com/300-Questions-About-Me-Yourself/dp/B0CFZGWJYT/?maas=maas_adg_815E3F7A2F560F75CDF3B2906983BBF1_afap_abs&ref_=aa_maas&tag=maas",
+   "attribution_tag_url": "https://www.amazon.com/300-Questions-About-Me-Yourself/dp/B0CFZGWJYT/?maas=maas_adg_815E3F7A2F560F75CDF3B2906983BBF1_afap_abs&ref_=aa_maas&tag=maas",
+   "board": "Questions to Ask Yourself",
+   "board_id": "1082552897870990990",
+   "primary_keyword": "questions to ask yourself",
+   "keyword_status": "trends",
+   "secondary_keywords": [
+    "deep questions to ask yourself",
+    "journal prompts"
+   ],
+   "template_family": "B (list)",
+   "photo_file": null,
+   "image_type": "rendered",
+   "season": "New Year (Jan 4-11 peak)",
+   "mix": "seasonal",
+   "slot": "9:00 PM",
+   "title": "Questions to Ask Yourself: 5 Deep Questions for a Fresh Start in January",
+   "alt_text": "Teal card listing five questions to ask yourself in January, including which childhood hobby you wish you had continued.",
+   "file_name": "w01-n6-questions-to-ask-yourself-january-list.png",
+   "due_et": "2027-01-09T21:00:00-05:00",
+   "due_bucharest": "2027-01-10T04:00:00+02:00",
+   "day_label": "Sat Jan 9",
+   "time_et": "9:00 PM",
+   "time_bucharest": "Sun 04:00",
+   "n": 40
   },
   {
    "channel": "Pinterest",
@@ -630,6 +1025,93 @@
    "link_note": "Link in bio",
    "attribution_tag_url": "https://www.amazon.com/300-Questions-Couples-Should-Ask/dp/B0CSF92QC9/?maas=maas_adg_089F2A3FC14CF52E2592D4194A69F516_afap_abs&ref_=aa_maas&tag=maas",
    "n": 28
+  },
+  {
+   "channel": "Pinterest",
+   "book": "Easy Maze Puzzle Book for Seniors",
+   "asin": "B0CP3FKPDW",
+   "attribution_campaign": "LB-Mazes",
+   "format": "Pin 1000×1500 · family A (maze)",
+   "series": "Maze of the Day",
+   "media_urls": [
+    "https://thelowebooks.github.io/lowebooks-media/2027-w01/pins/w01-n7-mazes-for-adults-green-dot-to-red-dot.png"
+   ],
+   "caption": "Mazes for adults with a pencil-and-paper twist: find the path from the green dot to the red dot. Large print mazes for seniors and maze puzzles for adults fill Easy Maze Puzzle Book for Seniors by Rann Lowe. This sample maze is new and not from the book.",
+   "image_hash": "ea2ead5f0ffbdb89fe681ba845e8f8097b421e0117ec01ab69c162abcaacd813",
+   "thumb": "w01-n7-mazes-for-adults-green-dot-to-red-dot.jpg",
+   "link_note": "Amazon Attribution link",
+   "destination_url": "https://www.amazon.com/Easy-Maze-Puzzle-Book-Seniors/dp/B0CP3FKPDW/?maas=maas_adg_AA2B34BFC64920A664BCA6E21D4CC1A5_afap_abs&ref_=aa_maas&tag=maas",
+   "attribution_tag_url": "https://www.amazon.com/Easy-Maze-Puzzle-Book-Seniors/dp/B0CP3FKPDW/?maas=maas_adg_AA2B34BFC64920A664BCA6E21D4CC1A5_afap_abs&ref_=aa_maas&tag=maas",
+   "board": "Puzzle Books For Adults",
+   "board_id": "1082552897868508809",
+   "primary_keyword": "mazes for adults",
+   "keyword_status": "suggest",
+   "secondary_keywords": [
+    "large print mazes for seniors",
+    "maze puzzles for adults"
+   ],
+   "template_family": "A (maze)",
+   "photo_file": null,
+   "image_type": "rendered",
+   "season": "evergreen",
+   "mix": "experiment (Puzzle Books For Adults board had 7 pin clicks on 58 impressions in December)",
+   "slot": "9:00 PM",
+   "title": "Mazes for Adults: Large Print Maze Puzzles for Seniors, Green Dot to Red Dot",
+   "alt_text": "Large print rectangular maze with a green start dot on the left and a red finish dot at the top.",
+   "file_name": "w01-n7-mazes-for-adults-green-dot-to-red-dot.png",
+   "due_et": "2027-01-10T21:00:00-05:00",
+   "due_bucharest": "2027-01-11T04:00:00+02:00",
+   "day_label": "Sun Jan 10",
+   "time_et": "9:00 PM",
+   "time_bucharest": "Mon 04:00",
+   "experiment": true,
+   "experiment_tag": "EXP-PIN-BOARD-PUZZLE",
+   "experiment_note": "Puzzle Books For Adults board (7 pin clicks on 58 impressions in December, small sample) against the Activities for Seniors board.",
+   "n": 41
   }
- ]
+ ],
+ "insights": {
+  "data_note": "Pulled from Buffer on Sat Jan 2: Lowe Books posts sent Dec 22 to Jan 1 (posts under 24 h old left out). Small samples, so these are hints. Buffer gives no follower count, skip rate or non-follower share, and Pinterest analytics in Buffer are unreliable, so Pinterest uses Rares's export (Dec 1-31: 1,696 impressions, 30 pin clicks, 3 outbound clicks, 2 saves on listed boards).",
+  "adjustments": [
+   "DO MORE of mazes: Instagram maze reels had about 115-160 views each (Dec 23 to Dec 31) against a median of about 10-40 for question and trivia reels. Two maze reels plus one Memory Lane quiz fill the free reel days (Tue, Thu, Sat).",
+   "TEST (new): maze timer, 5 s (Thu) against 10 s (Sat). Only two maze reels are free this week, so this is a hint, not a result.",
+   "LAST WEEK'S TEST MAZEOPEN (race line vs still maze): no difference. Instagram views 119 (RACE, Mon) against 118 and 114 (STATIC, Wed and Thu); the Sat and Sun reels were under 24 h old. Decision: keep the simpler STATIC version and drop the test.",
+   "DO LESS of Ask Your Parents, About Me and couples question reels on Instagram: 6-33 views each. They stay on Pinterest and Facebook only.",
+   "PINTEREST: most pins use photo scenes (Rares, 31 Dec): 5 of 7 are family E, plus a list pin and a maze pin. The maze pin goes on the Puzzle Books For Adults board as a test (7 pin clicks on 58 impressions in December).",
+   "FACEBOOK: no links or link comments (December is over the cap of 2; January count is 0 so far). Posts name the book to search for.",
+   "No keyword status changes: pins are under 2-3 weeks old (decide at 6-8 weeks)."
+  ],
+  "instagram": {
+   "summary": "Dec 26 - Jan 2: 13 posts, 566 views, reach 501, 0 shares, 0 saves, 0 follows, average watch 2.6 s. Follower count is not available from Buffer.",
+   "best": [
+    "Maze of the Day reels: 114-122 views each (median about 118)."
+   ],
+   "worst": [
+    "Parents, About Me, couples and trivia reels: 3-33 views (median about 10).",
+    "Single images and carousels: 0 views in Buffer."
+   ],
+   "errors": "No errored Instagram posts."
+  },
+  "facebook": {
+   "summary": "Dec 26 - Jan 2: 14 posts, 1,972 impressions, reach 1,836, 0 shares, 1 click. Most reels get 200-280 impressions; the Sat/Sun New Year and maze posts got under 60.",
+   "best": [
+    "Old TV trivia reels: 229-286 impressions."
+   ],
+   "worst": [
+    "Three posts at the end of the week: 0-18 impressions (Dec 27 to Jan 1, several under 24 h old)."
+   ],
+   "errors": "No errored Facebook posts."
+  },
+  "pinterest": {
+   "summary": "Export Dec 1-31 (Rares, 1 Jan): 1,696 impressions; listed boards had 30 pin clicks, 3 outbound clicks, 2 saves. Top boards: Activities for Seniors 452, Notebook Covers 240, Trivia 189. Pins are judged over 2-3 weeks and decided at 6-8 weeks.",
+   "best": [
+    "Activities for Seniors is the strongest board for impressions."
+   ],
+   "worst": [
+    "Too early for any pin-level or keyword-level call."
+   ],
+   "errors": "No errored pins, and no Random Knowledge video or image pin errored."
+  },
+  "caveats": "Small samples: none of these are trends. Instagram follower count and recommendation status are not available from Buffer."
+ }
 }
